@@ -1,8 +1,8 @@
 ---
-title: toolbox-export making toolbox containers fun and usable for all
+title: making toolbox containers fun and usable for all
 description: Toolbox-Export Making Toolbox Containers as Fun and Friendly as Possible
 date: '2026-11-29T15:12:53Z'
-draft: true
+draft: false
 tags:
   - toolbox
   - toolbx
@@ -18,7 +18,7 @@ slug: toolbox-export-making-toolbox-containers-fun-and-usable-for-all
 ---
 Toolbox containers is a great place to install and run software while keeping your host system Tidy from dependency collisions and vulnerable software.
 
-Assume you have installed a web browser or a text editor such as VS Code inside a toolbox container. Launching the editor by typing multiple commands or using an alias quickly becomes cumbersome. Toolbox containers share your SSH socket, secret manager, themes, and most importantly your user space (i.e., the     `$HOME` directory).
+Assume you have installed a web browser or a text editor such as VS Code inside a toolbox container. Launching the editor by typing multiple commands or using an alias quickly becomes cumbersome. Toolbox containers share your SSH socket, secret manager, themes, and most importantly your user space (i.e., the      `$HOME` directory).
 
 Toolbox containers are promoted for using with cli based tools. But they are equally capable of running graphical tools. 
 
