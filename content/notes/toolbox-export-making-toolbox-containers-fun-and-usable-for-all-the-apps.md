@@ -1,5 +1,5 @@
 ---
-title: 'toolbox-export making toolbox containers fun and usable for all the apps '
+title: toolbox-export making toolbox containers fun and usable for all
 description: Toolbox-Export Making Toolbox Containers as Fun and Friendly as Possible
 date: '2026-11-29T15:12:53Z'
 draft: true
@@ -14,10 +14,11 @@ tags:
   - toolbox-export
 isCJKLanguage: false
 headless: false
+slug: toolbox-export-making-toolbox-containers-fun-and-usable-for-all-the-apps
 ---
 Toolbox containers is a great place to install and run software while keeping your host system Tidy from dependency collisions and vulnerable software.
 
-Assume you have installed a web browser or a text editor such as VS Code inside a toolbox container. Launching the editor by typing multiple commands or using an alias quickly becomes cumbersome. Toolbox containers share your SSH socket, secret manager, themes, and most importantly your user space (i.e., the  `$HOME` directory).
+Assume you have installed a web browser or a text editor such as VS Code inside a toolbox container. Launching the editor by typing multiple commands or using an alias quickly becomes cumbersome. Toolbox containers share your SSH socket, secret manager, themes, and most importantly your user space (i.e., the   `$HOME` directory).
 
 Toolbox containers are promoted for using with cli based tools. But they are equally capable of running graphical tools. 
 
@@ -31,6 +32,6 @@ Toolbox is specially special because it doesn't hold your back in particular bin
 
 Virtually you are capable of Installing any applications from any repository Debian/Red Hat even applications from the AUR repository.
 
- 
+
 
 In the video I have shown how I am installing a web browser inside a container and playing a youtube video from that.
