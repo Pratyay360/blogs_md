@@ -14,7 +14,10 @@ tags:
   - linux
 isCJKLanguage: false
 headless: false
+slug: publish-an-app-on-httpsportable-linux-appsgithubio
 ---
 # **PORTABLE LINUX APPS**
 
 **the first AUR-inspired AppImage Software Center!**
+
+![portab](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86 "portable")
