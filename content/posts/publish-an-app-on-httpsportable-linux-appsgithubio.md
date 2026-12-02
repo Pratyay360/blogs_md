@@ -67,7 +67,7 @@ If everything done correctly, Then you will be having a folder on your desktop s
 └── x86_64-apps
 ```
 
-Under which they will be generating some files for you 
+During this phase, it will generate all the necessary files for you.
 
 
 
