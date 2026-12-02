@@ -25,7 +25,7 @@ Toolbox containers is a great place to install and run software while keeping yo
 
 Assume you have installed a web browser or a text editor such as VS Code inside a toolbox container. Launching the editor by typing multiple commands or using an alias quickly becomes cumbersome. Toolbox containers share your SSH socket, secret manager, themes, and most importantly your user space (i.e., the     `$HOME` directory).
 
-Toolbox containers are promoted for using with cli based tools. But they are equally capable of running graphical tools. 
+Toolbox containers are promoted for using with CLI based tools. But they are equally capable of running graphical tools. 
 
 Graphical applications like Code Editors, Text Editors, Video Players, web browsers, music players and many even terminal emulators too.
 
@@ -35,7 +35,18 @@ Toolbox is specially special because it doesn't hold your back in particular bin
 
 Virtually you are capable of Installing any applications from any repository Debian/Red Hat even applications from the AUR repository.
 
+## **Usage**
 
+Toolbox export is a batteries included utility. It performs all the necessary actions automatically.
+
+```bash
+toolbox-export init (initializes toolbox-export in your home directory)
+toolbox-export <app name> (creates both binary and desktop entry wrapper; automatically manages all the necessary cases, like a CLI-only application or a GUI application)
+
+toolbox-export -r / --rm <appname> (removes both binary and desktop entry wrapper)
+```
+
+Install the app using the method below.
 
 ```bash
 curl -fSsL https://raw.githubusercontent.com/Pratyay360/toolbox-export/refs/heads/main/install.sh | sh
