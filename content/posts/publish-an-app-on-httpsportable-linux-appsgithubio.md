@@ -24,7 +24,7 @@ slug: publish-an-app-on-httpsportable-linux-appsgithubio
 
 [![portable linux apps](https://i.ibb.co/27jmxwrv/ppppppppppppppppppp-png.png)](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
-To create an app you need to have an appstream meta file [https://www.freedesktop.org/software/appstream/metainfocreator/](https://www.freedesktop.org/software/appstream/metainfocreator/#/)
+To create an app you need to have an app stream meta file [https://www.freedesktop.org/software/appstream/metainfocreator/](https://www.freedesktop.org/software/appstream/metainfocreator/#/)
 
 install appman cli (rootless method)
 
