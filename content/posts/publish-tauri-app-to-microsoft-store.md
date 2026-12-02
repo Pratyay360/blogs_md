@@ -20,7 +20,6 @@ isCJKLanguage: false
 headless: false
 slug: publish-tauri-app-to-microsoft-store
 ---
-
 I recently built Drawx, a desktop app built using [https://v2.tauri.app/](https://v2.tauri.app/) And Vite + React. Tauri is rust based framework for building cross-platform applications. Many Tauri projects already have CI set up (for example, through [https://web.crabnebula.cloud](https://web.crabnebula.cloud/)), but publishing to the Microsoft Store is a different process you can only publish signed app on the app store.
 
 This guide walks through the steps to publish a Tauri app to the Microsoft Store.
@@ -749,5 +748,7 @@ finally {
 ```
 
 The app store listing
+
+
 
 [![Drawx draw](https://i.ibb.co/5xvbQQ4C/image-png.png)](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)
