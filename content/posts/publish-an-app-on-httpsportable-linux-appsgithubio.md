@@ -20,6 +20,30 @@ slug: publish-an-app-on-httpsportable-linux-appsgithubio
 
 **The first AUR inspired AppImage Software Center**
 
+
+
 [![portable linux apps](https://i.ibb.co/27jmxwrv/ppppppppppppppppppp-png.png)](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
 To create an app you need to have an appstream meta file [https://www.freedesktop.org/software/appstream/metainfocreator/](https://www.freedesktop.org/software/appstream/metainfocreator/#/)
+
+install appman cli (rootless method)
+
+```bash
+curl https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman > ~/.local/bin/appman
+```
+
+
+
+## review the script from 
+
+[https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman](https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman)
+
+
+
+![null](https://i.ibb.co/23RJdYrx/image-png.png)
+
+[fork the repo first and](https://github.com/ivan-hc/AM) 
+
+
+
+&nbsp;
