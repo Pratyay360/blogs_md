@@ -34,9 +34,11 @@ The ISOs in this project are usually 5 to 6 gigabytes on an average. That is too
 
 A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFile](https://gofile.io/).
 
+![file manager in go files](https://i.ibb.co/dsX58gsQ/image-png.png)
+
+![latest iso](https://i.ibb.co/YTLxw7Tv/image-png.png)
 
 
-&nbsp;
 
 ## What the BlueBuild action does
 
@@ -60,13 +62,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The Sigstore/cosign secret used to sign the image.
 >
-> Example:       `${{ secrets.COSIGN_PRIVATE_KEY }}`
+> Example:        `${{ secrets.COSIGN_PRIVATE_KEY }}`
 >
 > ### `cosign_public_key:` **(optional)**
 >
 > The public key, but passed as env.
 >
-> Example:       `${{ secrets.COSIGN_PUBLIC_KEY }}`
+> Example:        `${{ secrets.COSIGN_PUBLIC_KEY }}`
 >
 > Default: “
 >
@@ -80,7 +82,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The token used to sign into the container registry.
 >
-> Example:       `${{ github.token }}`
+> Example:        `${{ github.token }}`
 >
 > Default: “
 >
@@ -88,13 +90,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The username used to sign into the container registry.
 >
-> Default:       `${{ github.repository_owner }}`
+> Default:        `${{ github.repository_owner }}`
 >
 > ### `pr_event_number:` **(required)**
 >
 > The event number used to tag images pushed from pull requests.
 >
-> Example:       `${{ github.event.number }}`
+> Example:        `${{ github.event.number }}`
 >
 > ### `maximize_build_space:` **(optional)**
 >
@@ -124,7 +126,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > Example: `ublue-os`
 >
-> Default:       `${{ github.repository_owner }}`
+> Default:        `${{ github.repository_owner }}`
 >
 > ### `chunkah:` **(optional)**
 >
@@ -218,7 +220,7 @@ create an account on [gofile.io](https://gofile.io/)   And store the API KEY sec
 
 ![apikey](https://i.ibb.co/yc0SwnVd/image-png.png)
 
-Store the api key in repository secret 
+Store the API key in repository secret 
 
 ![GoFile storage overview](https://i.ibb.co/GQDrgfbC/image-png.png)
 
