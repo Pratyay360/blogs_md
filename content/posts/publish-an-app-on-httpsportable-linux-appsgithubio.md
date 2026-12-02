@@ -42,8 +42,40 @@ curl https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087
 
 ![null](https://i.ibb.co/23RJdYrx/image-png.png)
 
-[fork the repo first and](https://github.com/ivan-hc/AM) 
+[fork the repo first,](https://github.com/ivan-hc/AM) You need to have a GitHub repo with releases which contains `.appimage`
+
+```sh
+appman -t https://github.com/pratyay360/drawx
+```
+
+For non GitHub links like custom CDNs the process is still quiet similar 
+
+```bash
+appman -t https://cdn.crabnebula.app/download/pratyay/drawx/latest/platform/appimage-x86_64
+```
+
+If everything done correctly, Then you will be having a folder on your desktop saying AM scripts. 
 
 
+
+![null](https://i.ibb.co/yFJ08CzP/image-png.png)
+
+```bash
+.
+├── list
+├── x86_64
+│   └── antigravity
+└── x86_64-apps
+```
+
+Under which they will be generating some files for you 
+
+
+
+[![YouTube video](https://img.youtube.com/vi/GQBhLXVmhCA/maxresdefault.jpg "YouTube video")](https://www.youtube.com/watch?v=GQBhLXVmhCA)
+
+
+
+&nbsp;
 
 &nbsp;
