@@ -5,7 +5,7 @@ description: >-
   its package, adding an AM installation script, and contributing the app
   listing and icon through GitHub.
 date: '2026-12-01T21:02:58Z'
-draft: true
+draft: false
 keywords: []
 tags:
   - portable
