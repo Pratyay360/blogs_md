@@ -1,12 +1,11 @@
 ---
-title: 'Publish an app on https://portable-linux-apps.github.io/'
+title: Publish an app on portable-linux-apps.github.io
 description: >-
   Submit your appimage to the portable-linux-apps.github.io catalog by preparing
   its package, adding an AM installation script, and contributing the app
   listing and icon through GitHub.
 date: '2026-12-01T21:02:58Z'
 draft: false
-keywords: []
 tags:
   - portable
   - appimage
@@ -16,11 +15,11 @@ isCJKLanguage: false
 headless: false
 slug: publish-an-app-on-httpsportable-linux-appsgithubio
 ---
-### **PORTABLE LINUX APPS**
+### PORTABLE Linux APPS
 
-**The first AUR inspired AppImage Software Center**
+The first AUR inspired AppImage Software Center
 
-
+[https://portable-linux-apps.github.io/](https://portable-linux-apps.github.io/)
 
 [![portable linux apps](https://i.ibb.co/27jmxwrv/ppppppppppppppppppp-png.png)](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
@@ -34,7 +33,7 @@ curl https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087
 
 
 
-## review the script from 
+## review the script from
 
 [https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman](https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman)
 
