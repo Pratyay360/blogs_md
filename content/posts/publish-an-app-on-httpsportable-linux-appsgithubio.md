@@ -18,6 +18,6 @@ slug: publish-an-app-on-httpsportable-linux-appsgithubio
 ---
 ### **PORTABLE LINUX APPS**
 
-**The first AUR inspired AppImage Software Center!**
+**The first AUR inspired AppImage Software Center**
 
-![guide](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
+[![portable linux apps](https://i.ibb.co/27jmxwrv/ppppppppppppppppppp-png.png)](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
