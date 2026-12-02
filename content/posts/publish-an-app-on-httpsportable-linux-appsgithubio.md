@@ -15,7 +15,7 @@ isCJKLanguage: false
 headless: false
 slug: publish-an-app-on-httpsportable-linux-appsgithubio
 ---
-### PORTABLE Linux APPS
+## PORTABLE Linux APPS
 
 The first AUR inspired AppImage Software Center
 
