@@ -54,4 +54,4 @@ curl -sf http://goblin.run/github.com/Pratyay360/toolbox-export | PREFIX=~/.loca
 
 [![toolbox-export](https://i.ibb.co/vN71pTV/image-png.png)](https://github.com/user-attachments/assets/f0df1ade-9312-47be-bffe-65230bde1d67)
 
-In the video I have shown how I am installing a web browser inside a container and playing a YouTube video from that.
+In the video I have shown how I am installing a web browser inside a toolbox container and playing a YouTube video from that.
