@@ -1,21 +1,16 @@
 ---
-title: How to Build a Custom Linux ISO a diy guide
+title: 'A DIY Guide: Creating Your Own Custom Linux ISO'
 description: >-
-  Learn how to use a custom bootc image and GitHub Actions to automate builds of
-  tailored Linux ISO images for your specific needs.
+  Streamline your tailored Linux ISO builds using GitHub Actions and custom
+  bootc images.
 date: '2026-11-23T18:37:31Z'
 draft: false
 tags:
   - bluebuild
-  - ublue
   - gofiles
-  - github
   - iso
-  - os
   - bootc
   - linux
-  - opensource
-  - git
 isCJKLanguage: false
 headless: false
 slug: build-custom-linux-iso-diy
@@ -26,13 +21,13 @@ You should already have a bootc container build CI pipeline based on the [BlueBu
 
 GitHub Actions has enough compute to build the image. Artifact storage is the weak point, so this workflow uploads the finished ISO to a separate file host.
 
-![GitHub Actions storage limits](https://i.ibb.co/0p4PkZKF/image-png.png)
+![GitHub Actions storage limits](https://i.ibb.co/0p4PkZKF/image-png.png "GitHub Actions storage limits")
 
 The ISOs in this project are usually 5 to 6 gigabytes on an average. That is too large for an Actions artifact.
 
-![Example ISO size](https://i.ibb.co/Z1vLMRrM/image-png.png)
+![Example ISO size](https://i.ibb.co/Z1vLMRrM/image-png.png "Example ISO size")
 
-A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFile](https://gofile.io/).
+A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFiles](https://gofile.io/).
 
 ![file manager in go files](https://i.ibb.co/dsX58gsQ/image-png.png)
 
@@ -62,13 +57,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The Sigstore/cosign secret used to sign the image.
 >
-> Example:        `${{ secrets.COSIGN_PRIVATE_KEY }}`
+> Example:         `${{ secrets.COSIGN_PRIVATE_KEY }}`
 >
 > ### `cosign_public_key:` **(optional)**
 >
 > The public key, but passed as env.
 >
-> Example:        `${{ secrets.COSIGN_PUBLIC_KEY }}`
+> Example:         `${{ secrets.COSIGN_PUBLIC_KEY }}`
 >
 > Default: “
 >
@@ -82,7 +77,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The token used to sign into the container registry.
 >
-> Example:        `${{ github.token }}`
+> Example:         `${{ github.token }}`
 >
 > Default: “
 >
@@ -90,13 +85,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The username used to sign into the container registry.
 >
-> Default:        `${{ github.repository_owner }}`
+> Default:         `${{ github.repository_owner }}`
 >
 > ### `pr_event_number:` **(required)**
 >
 > The event number used to tag images pushed from pull requests.
 >
-> Example:        `${{ github.event.number }}`
+> Example:         `${{ github.event.number }}`
 >
 > ### `maximize_build_space:` **(optional)**
 >
@@ -126,7 +121,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > Example: `ublue-os`
 >
-> Default:        `${{ github.repository_owner }}`
+> Default:         `${{ github.repository_owner }}`
 >
 > ### `chunkah:` **(optional)**
 >
