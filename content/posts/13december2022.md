@@ -6,9 +6,7 @@ description: >-
 date: '2022-12-13T00:00:00Z'
 draft: false
 tags:
-  - vps
   - cloud
-  - vpn
   - openvpn
   - github
   - education
