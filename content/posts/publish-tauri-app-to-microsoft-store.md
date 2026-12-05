@@ -39,7 +39,7 @@ These pages explain code signing and certificate options:
 
 ![Partner Center dashboard](https://i.ibb.co/B56kMjnS/image-png.png "Partner center dashboard")
 
-![Partner Center](https://i.ibb.co/BKjPvY7Y/image-png.png)
+![Partner Center](https://i.ibb.co/BKjPvY7Y/image-png.png "Partner Center")
 
 ![Partner Center create app](https://i.ibb.co/fdtD9HHj/image-png.png "Partner center create app")
 
