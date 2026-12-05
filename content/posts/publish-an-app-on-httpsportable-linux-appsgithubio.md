@@ -5,10 +5,11 @@ date: '2026-12-01T21:02:58Z'
 draft: false
 tags:
   - appimage
-  - openource
   - linux
+  - opensource
 isCJKLanguage: false
 headless: false
+slug: publish-an-app-on-httpsportable-linux-appsgithubio
 ---
 ## PORTABLE Linux APPS
 
