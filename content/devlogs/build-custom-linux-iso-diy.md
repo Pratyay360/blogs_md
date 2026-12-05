@@ -29,7 +29,7 @@ The ISOs in this project are usually 5 to 6 gigabytes on an average. That is too
 
 A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFiles](https://gofile.io/).
 
-![file manager in go files](https://i.ibb.co/dsX58gsQ/image-png.png)
+![file manager in gofiles](https://i.ibb.co/dsX58gsQ/image-png.png "file manager in gofiles")
 
 ![latest iso](https://i.ibb.co/YTLxw7Tv/image-png.png)
 
