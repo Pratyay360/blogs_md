@@ -1,5 +1,5 @@
 ---
-title: Setting up a Free Self Hosted VPN Using only GitHub Education Pack for free
+title: Setting up Self Hosted VPN using only GitHub Education Pack for free
 description: >-
   Explore this step by step guide to using the GitHub Student Developer Pack to
   set up a self hosted VPN, including the key tools and configuration steps.
