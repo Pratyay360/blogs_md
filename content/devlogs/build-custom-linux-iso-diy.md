@@ -33,8 +33,6 @@ A small object storage will not cover a file size of 5 6 gigabytes it would be h
 
 ![latest iso](https://i.ibb.co/YTLxw7Tv/image-png.png "latest iso")
 
-
-
 ## What the BlueBuild action does
 
 The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-action/) Lists the inputs for the image build. The action publishes a container image, not an ISO. The ISO comes next, using that published image as its input.
