@@ -6,12 +6,9 @@ description: >-
 date: '2022-12-13T00:00:00Z'
 draft: false
 tags:
-  - digital ocean
   - vps
   - cloud
-  - github education
   - vpn
-  - proxy
   - openvpn
   - github
   - education
@@ -19,7 +16,6 @@ isCJKLanguage: false
 headless: false
 slug: 13december2022
 ---
-
 ## Step by Step Guide to Setting Up a Free Self Hosted VPN Using GitHub Education Pack
 
 ### Setting Up a privacy friendly Free VPN
