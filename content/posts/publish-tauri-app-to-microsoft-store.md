@@ -25,8 +25,6 @@ Start with Microsoft Partner Center: [https://partner.microsoft.com/en-US/](http
 
 Sign in to your Partner Center account, or create one if you do not have one yet.
 
-
-
 [![Partner Center](https://i.ibb.co/jk5CMTR7/image-png.png "Partner Center")](https://partner.microsoft.com/)
 
 ## 2. Understand code signing
@@ -51,7 +49,7 @@ In Partner Center, reserve the name you want to use for your app.
 
 ![partner center apps](https://i.ibb.co/s9LGJBLd/image-png.png "Partner center apps")
 
-![reserve app name](https://i.ibb.co/pjw8ghpz/image-png.png)
+![reserve app name](https://i.ibb.co/pjw8ghpz/image-png.png "reserve app name")
 
 ### 4. Get a code signing certificate for releasing `.exe` or `.msi`
 
