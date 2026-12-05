@@ -31,7 +31,7 @@ A small object storage will not cover a file size of 5 6 gigabytes it would be h
 
 ![file manager in gofiles](https://i.ibb.co/dsX58gsQ/image-png.png "file manager in gofiles")
 
-![latest iso](https://i.ibb.co/YTLxw7Tv/image-png.png)
+![latest iso](https://i.ibb.co/YTLxw7Tv/image-png.png "latest iso")
 
 
 
