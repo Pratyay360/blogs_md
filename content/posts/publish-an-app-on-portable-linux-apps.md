@@ -35,7 +35,11 @@ curl https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087
 
 Fork the repo :- [https://github.com/ivan-hc/AM](https://github.com/ivan-hc/AM)
 
+
+
 ![am repo](https://i.ibb.co/23RJdYrx/image-png.png "am repo")
+
+
 
 You need to have a GitHub repo with releases which contains some `.appimage` binaries.
 
