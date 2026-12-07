@@ -1,6 +1,8 @@
 ---
-title: Publish an apps as appimage on portable-linux-apps
-description: ' Submit your appimage to the portable-linux-apps catalog by preparing its recepie, adding AM installation script, and contributing the app listing and icon through GitHub.'
+title: Submit Your AppImage to the Portable Linux Apps Catalog
+description: >-
+  Learn how to prepare an AppImage recipe, add an AM installation script, and
+  submit your app listing and icon to the catalog through GitHub.
 date: '2026-12-01T21:02:58Z'
 draft: false
 tags:
