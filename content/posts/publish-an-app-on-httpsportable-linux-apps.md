@@ -7,6 +7,8 @@ tags:
   - appimage
   - linux
   - opensource
+  - portable
+  - application
 isCJKLanguage: false
 headless: false
 slug: publish-an-app-on-httpsportable-linux-apps
