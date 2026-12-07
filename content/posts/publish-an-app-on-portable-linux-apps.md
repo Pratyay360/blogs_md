@@ -1,5 +1,5 @@
 ---
-title: Publish an app on portable-linux-apps
+title: Publish an apps as appimage on portable-linux-apps
 description: ' Submit your appimage to the portable-linux-apps catalog by preparing its recepie, adding AM installation script, and contributing the app listing and icon through GitHub.'
 date: '2026-12-01T21:02:58Z'
 draft: false
