@@ -30,12 +30,12 @@ slug: making-toolbox-containers-fun-and-usable-for-all
 ## Table of Contents
 
 1. [Why Toolbox Containers?](#why-toolbox-containers)
-2. [The Problem: Apps Trapped Inside the Container](#the-problem)
-3. [How Toolbox-Export Works](#how-it-works)
+2. [The Problem: Apps Trapped Inside the Container](#the-problem-apps-trapped-inside-the-container)
+3. [How Toolbox-Export Works](#how-toolbox-export-works)
 4. [Installation](#installation)
 5. [Usage](#usage)
 6. [What You Can (and Can't) Run](#limitations)
-7. [FAQ](#faq)
+7. [Limitations](#limitations)
 
 ## Why Toolbox Containers?
 
