@@ -1,5 +1,5 @@
 ---
-title: Toolbox export making Toolbox Containers as Fun and Friendly as Possible
+title: Toolbox-export making toolbox containers fun and usable
 description: >-
   Explore how Toolbox Export can make working with Toolbox containers more
   approachable, with a focus on a friendlier, smoother user experience.
@@ -15,43 +15,123 @@ isCJKLanguage: false
 headless: false
 slug: making-toolbox-containers-fun-and-usable-for-all
 ---
-Toolbox containers is a great place to install and run software while keeping your host system Tidy from dependency collisions and vulnerable software.
 
-Assume you have installed a web browser or a text editor such as VS Code inside a toolbox container. Launching the editor by typing multiple commands or using an alias quickly becomes cumbersome. Toolbox containers share your SSH socket, secret manager, themes, and most importantly your user space (i.e., the      `$HOME` directory).
+# Toolbox Export: Run GUI Apps from Containers Like Native Programs
 
-Toolbox containers are promoted for using with CLI based tools. But they are equally capable of running graphical tools. 
+**Quick answer:** `toolbox-export` is a small utility that creates wrapper scripts and `.desktop` entries for applications installed inside a Toolbox container, so they launch from your host's app menu or terminal exactly like native programs no manual `.desktop` file editing required.
 
-Graphical applications like Code Editors, Text Editors, Video Players, web browsers, music players and many even terminal emulators too.
+## Key Takeaways
 
-Nothing is going to hold you back from being used Inside container except for some which depends on drivers or some applications which require deep integration with hardware like `airmon-ng`, wire shark. 
+- Toolbox containers shares the `$HOME` directory, `SSH_AGENT`, and themes, making them ideal for isolating software without isolating your configuration.
+- `toolbox-export` bridges the gap: one command exports an app's binary wrapper and its desktop entry to the host.
+- It works for CLI tools (like VS Code's `code` command) and GUI apps (browsers, video players, terminals) alike.
+- Installation takes under a minute via curl, Go, mise, or stew.
 
-Toolbox is specially special because it doesn't hold your back in particular binary format Like .deb or .RPMs 
+## Table of Contents
 
-Virtually you are capable of Installing any applications from any repository Debian/Red Hat even applications from the AUR repository.
+1. [Why Toolbox Containers?](#why-toolbox-containers)
+2. [The Problem: Apps Trapped Inside the Container](#the-problem)
+3. [How Toolbox-Export Works](#how-it-works)
+4. [Installation](#installation)
+5. [Usage](#usage)
+6. [What You Can (and Can't) Run](#limitations)
+7. [FAQ](#faq)
 
-## **Usage**
+## Why Toolbox Containers?
 
-Toolbox export is a batteries included utility. It performs all the necessary actions automatically.
+[Toolbox](https://containertoolbx.org/) (toolbx) containers are one of the cleanest ways to install and run software without polluting your host system. Because they share your home directory, SSH socket, secrets manager, and desktop themes, the experience inside a container feels remarkably close to working natively you keep your configs, dotfiles, and credentials.
+
+That means you get:
+
+- No dependency collisions — install conflicting library versions inside the container, not on your host.
+- No vulnerable packages piling up on the host — remove the container and the software is gone, cleanly.
+- Any packaging format you like — Toolbox isn't tied to `.deb` or `.rpm`; you can install any application in Debian, Fedora, Arch Linux, etc. inside the same container.
+
+Toolbox is generally promoted for CLI based development workflows, but it is equally capable of running graphical applications  code editors, browsers, video players, music players, and even terminal emulators.
+
+## The Problem: Apps Trapped Inside the Container
+
+Here's the friction point. You install VS Code or a browser inside your toolbox container, and then every launch becomes a chore:
 
 ```bash
-toolbox-export init (initializes toolbox-export in your home directory)
-toolbox-export <app name> (creates both binary and desktop entry wrapper; automatically manages all the necessary cases, like a CLI-only application or a GUI application)
-
-toolbox-export -r / --rm <appname> (removes both binary and desktop entry wrapper)
+toolbox enter
+code .
+# or, from the host:
+toolbox run code .
 ```
 
-Install the app using the method below.
+Typing multiple commands or maintaining a pile of shell aliases gets old fast. And GUI apps installed in the container don't appear in your host's application menu at all, because their `.desktop` files live in the container's `/usr/share/applications/`, not on the host.
+
+You can do this manually — copy the `.desktop` file to `~/.local/share/applications` and rewrite its `Exec=` line to call `toolbox run` — but it's tedious and error-prone. Notably, the Toolbox developers have declined to build this feature in, so third-party utilities fill the gap.
+
+## How `toolbox-export` Works
+
+`toolbox-export` is a batteries-included utility that performs all the necessary actions automatically. For any app installed inside a container, it:
+
+1. Creates a _binary wrapper_ on the host (so you can type `code` from any terminal).
+2. Creates a _desktop entry_ (so the app shows up in your launcher with its icon).
+3. Detects whether the app is _CLI only_ or _GUI_ and handles each case correctly.
 
 ```bash
+toolbox-export init                    # one-time setup in your home directory
+toolbox-export <app name>              # export an app (wrapper + .desktop entry)
+toolbox-export -r / --rm <appname>     # remove both wrappers later
+```
+
+The exported app behaves like a native program: pin it to your dock, add it to favorites, launch it from a file manager's "Open with" menu.
+
+## Installation
+
+Pick whichever method fits your setup:
+
+```bash
+# curl (no extra tooling required)
 curl -fSsL https://raw.githubusercontent.com/Pratyay360/toolbox-export/refs/heads/main/install.sh | sh
 
-mise github:Pratyay360/toolbox-export@latest
+# Go
 go install github.com/Pratyay360/toolbox-export@latest
-stew s Pratyay360/toolbox-export
+
+# mise
+mise github:Pratyay360/toolbox-export@latest
+
+# mise (Go backend)
 mise install go:github.com/Pratyay360/toolbox-export@latest
+
+# stew
+stew s Pratyay360/toolbox-export
+
+# goblin
 curl -sf http://goblin.run/github.com/Pratyay360/toolbox-export | PREFIX=~/.local/bin sh
 ```
 
-[![toolbox-export](https://i.ibb.co/vN71pTV/image-png.png)](https://github.com/user-attachments/assets/f0df1ade-9312-47be-bffe-65230bde1d67)
+## Usage
 
-In the video I have shown how I am installing a web browser inside a toolbox container and playing a YouTube video from that.
+1. Enter your container and install the app as you normally would (e.g., `sudo dnf install code` or `yay -S firefox`).
+
+2. Export it:
+
+```bash
+toolbox-export code        # VS Code: CLI wrapper + desktop entry
+toolbox-export firefox     # GUI app: desktop entry + binary wrapper
+```
+
+3. Done. The app now launches from your host app menu or terminal — even playing hardware-accelerated video from a browser installed inside the container.
+
+To clean up later:
+
+```bash
+toolbox-export -r code
+```
+
+This removes both the binary wrapper and the desktop entry, leaving no residue on your host.
+
+## limitations
+
+Almost nothing holds an application back from running inside a container. Practical exceptions include tools that need direct hardware access, such as:
+
+- `airmon-ng` and other Wi-Fi injection tools
+- Wireshark in raw-capture mode (without proper group/udev setup)
+- GPU-compute tools without device passthrough configured
+
+For everyday desktop software — editors, browsers, media players, terminals — toolbox-export handles everything automatically.
+

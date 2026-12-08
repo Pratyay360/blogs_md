@@ -15,43 +15,41 @@ isCJKLanguage: false
 headless: false
 slug: publish-an-app-on-portable-linux-apps
 ---
-## PORTABLE Linux APPS
+## Portable Linux Apps
 
-The first AUR inspired AppImage Software Center [https://portable-linux-apps.github.io/](https://portable-linux-apps.github.io/)
+[Portable Linux Apps](https://portable-linux-apps.github.io/) is an AUR-inspired AppImage software center.
 
 [![portable linux apps](https://i.ibb.co/27jmxwrv/ppppppppppppppppppp-png.png "Portable linux apps")](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
-To create an app you need to have an app stream meta file [https://www.freedesktop.org/software/appstream/metainfocreator/](https://www.freedesktop.org/software/appstream/metainfocreator/#/)
+To submit an app, you need an AppStream metadata file, which you can generate with the [AppStream Metainfo Creator](https://www.freedesktop.org/software/appstream/metainfocreator/#/).
 
-install appman cli (rootless method)
+Install the `appman` CLI (rootless method):
 
 ```bash
 curl https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman > ~/.local/bin/appman
 ```
 
-## Review the script from
+You can review the script directly in [this GitHub Gist](https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman).
 
-[https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman](https://gist.githubusercontent.com/Pratyay360/0180c5beb33cc72407a7a04ec5087625/raw/5ec864313aa29024b7f4ac67d1888eb6c8fbad1e/appman)
-
-Fork the repo :- [https://github.com/ivan-hc/AM](https://github.com/ivan-hc/AM)
+Fork the [AM repository](https://github.com/ivan-hc/AM).
 
 
 ![am repo](https://i.ibb.co/23RJdYrx/image-png.png "appman repo")
 
 
-You need to have a GitHub repo with releases which contains some `.appimage` binaries.
+You need a GitHub repository with releases that contain `.appimage` binaries:
 
 ```sh
 appman -t https://github.com/pratyay360/drawx
 ```
 
-For non GitHub links like custom CDNs the process is still quiet similar 
+For non-GitHub links such as custom CDNs, the process is quite similar:
 
 ```bash
 appman -t https://cdn.crabnebula.app/download/pratyay/drawx/latest/platform/appimage-x86_64
 ```
 
-If you’ve followed all the steps correctly so far, you should now see a folder named **“AM scripts”** on your desktop.
+You should now see a folder named `AM scripts` on your desktop.
 
 
 ![desktop layout](https://i.ibb.co/yFJ08CzP/image-png.png "desktop layout")
@@ -65,7 +63,7 @@ If you’ve followed all the steps correctly so far, you should now see a folder
 └── x86_64-apps
 ```
 
-During this phase, it will generate all the necessary files for you. A small video guide to help you get started.
+`appman` generates these files for you. Here is a short video guide walking through the setup:
 
 
 [![YouTube video](https://img.youtube.com/vi/GQBhLXVmhCA/maxresdefault.jpg "YouTube video")](https://www.youtube.com/watch?v=GQBhLXVmhCA)

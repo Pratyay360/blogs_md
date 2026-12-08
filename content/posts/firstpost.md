@@ -13,6 +13,7 @@ isCJKLanguage: false
 headless: false
 slug: firstpost
 ---
+
 This is my small corner in the internet will be sharing ideas and thoughts
 maybe no one will be reading this but who cares. If only me and google spider
 reads this that’s perfectly fine. I will be writing stuff here sharing my views,

@@ -1,5 +1,5 @@
 ---
-title: Release tauri based desktop app on microsoft store.
+title: Release a Tauri-based desktop app on the Microsoft Store
 description: >-
   Learn how to distribute a Tauri v2 app through the Microsoft Store and
   submitting your app in Partner Center.
@@ -15,11 +15,9 @@ isCJKLanguage: false
 headless: false
 slug: publish-tauri-app-to-microsoft-store
 ---
-I recently built Drawx, a desktop app built using [https://v2.tauri.app/](https://v2.tauri.app/) And Vite + React. Tauri is rust based framework for building cross-platform applications. Many Tauri projects already have CI set up (for example, through [https://web.crabnebula.cloud](https://web.crabnebula.cloud/)), but publishing to the Microsoft Store is a different process you can only publish signed app on the app store.
+I recently built Drawx, a desktop app BUILT with [Tauri v2](https://v2.tauri.app/) and Vite + React. Tauri is a Rust-based framework for building cross-platform applications. Many Tauri projects already have CI set up (for example, through [CrabNebula Cloud](https://web.crabnebula.cloud/)), but publishing to the Microsoft Store requires a different process because the Store only accepts signed packages.
 
-This guide walks through the steps to publish a Tauri app to the Microsoft Store.
-
-Start with Microsoft Partner Center: [https://partner.microsoft.com/en-US/](https://partner.microsoft.com/en-US/)
+This guide covers the steps to publish a Tauri app to the Microsoft Store, starting in [Microsoft Partner Center](https://partner.microsoft.com/en-US/).
 
 ## 1. Sign in to Partner Center
 
@@ -29,12 +27,12 @@ Sign in to your Partner Center account, or create one if you do not have one yet
 
 ## 2. Understand code signing
 
-If you plan to publish desktop binaries, you need to understand code signing. Code signing certificates come from trusted certificate authorities, and they usually cost money. You cannot create your own trusted certificate and expect Windows or users to trust it in the same way.
+If you plan to publish desktop binaries, you need a code signing certificate from a trusted certificate authority, which usually costs money. Self-signed certificates will not be trusted by Windows or end users in the same way.
 
 These pages explain code signing and certificate options:
 
-- [What is a code signing certificate? (Global Sign)](https://www.globalsign.com/en/code-signing-certificate/what-is-code-signing-certificate)
-- [Code signing certificates from (DigiCert)](https://www.digicert.com/signing/code-signing-certificates#code_signing_key_locker)
+- [What is a code signing certificate? (GlobalSign)](https://www.globalsign.com/en/code-signing-certificate/what-is-code-signing-certificate)
+- [Code signing certificates from DigiCert](https://www.digicert.com/signing/code-signing-certificates#code_signing_key_locker)
 - [Partner Center dashboard](https://partner.microsoft.com/en-us/dashboard/home)
 
 ![Partner Center dashboard](https://i.ibb.co/B56kMjnS/image-png.png "Partner center dashboard")
@@ -51,13 +49,13 @@ In Partner Center, reserve the name you want to use for your app.
 
 ![reserve app name](https://i.ibb.co/pjw8ghpz/image-png.png "reserve app name")
 
-### 4. Get a code signing certificate for releasing `.exe` or `.msi`
+## 4. Get a code signing certificate for releasing `.exe` or `.msi`
 
-If you publish `.exe` or `.msi` Installers in the Store. Getting a code signing is necessary you need a code signing certificate which can be obtained from online providers, [DigiCert](https://www.digicert.com/signing/code-signing-certificates#code_signing_key_locker) [or Global Sign.](https://www.globalsign.com/en/code-signing-certificate/what-is-code-signing-certificate)
+If you publish `.exe` or `.msi` installers in the Store, you need a code signing certificate from a provider such as [DigiCert](https://www.digicert.com/signing/code-signing-certificates#code_signing_key_locker) or [GlobalSign](https://www.globalsign.com/en/code-signing-certificate/what-is-code-signing-certificate).
 
-### 5. Use Microsoft Store signing with MSIX
+## 5. Use Microsoft Store signing with MSIX
 
-Microsoft can sign your package when you submit it to the Store, but your package must be in `.msix` or `.appx` Format this is the only way to publish an app for free.
+Microsoft can sign your package when you submit it to the Store, but your package must be in `.msix` or `.appx` format. This is the only way to publish an app without buying a certificate.
 
 ![create msix & appx](https://i.ibb.co/9mJF99yq/image-png.png "Create msix and appx")
 
@@ -219,7 +217,7 @@ jobs:
           }
 ```
 
-## 7. Example Power Shell script (`scripts/msi-to-msix.ps1`)
+## 7. Example PowerShell script (`scripts/msi-to-msix.ps1`)
 
 ```powershell
 #Requires -Version 5.1
@@ -742,6 +740,6 @@ finally {
 }
 ```
 
-### The app store listing
+## 8. The Microsoft Store listing
 
 [![Drawx draw on appstore](https://i.ibb.co/5xvbQQ4C/image-png.png "Drawx draw on appstorage")](https://apps.microsoft.com/store/detail/9MT3RCXNDBT4?cid=DevShareMCLPCS)
