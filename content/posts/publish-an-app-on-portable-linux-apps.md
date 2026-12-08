@@ -17,7 +17,7 @@ slug: publish-an-app-on-portable-linux-apps
 ---
 ## Portable Linux Apps
 
-[Portable Linux Apps](https://portable-linux-apps.github.io/) is an AUR-inspired AppImage software center.
+[Portable Linux Apps](https://portable-linux-apps.github.io/) Is an AUR-inspired AppImage software center.
 
 [![portable linux apps](https://i.ibb.co/27jmxwrv/ppppppppppppppppppp-png.png "Portable linux apps")](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
@@ -33,9 +33,7 @@ You can review the script directly in [this GitHub Gist](https://gist.githubuser
 
 Fork the [AM repository](https://github.com/ivan-hc/AM).
 
-
 ![am repo](https://i.ibb.co/23RJdYrx/image-png.png "appman repo")
-
 
 You need a GitHub repository with releases that contain `.appimage` binaries:
 
@@ -51,9 +49,7 @@ appman -t https://cdn.crabnebula.app/download/pratyay/drawx/latest/platform/appi
 
 You should now see a folder named `AM scripts` on your desktop.
 
-
 ![desktop layout](https://i.ibb.co/yFJ08CzP/image-png.png "desktop layout")
-
 
 ```bash
 .
@@ -64,6 +60,5 @@ You should now see a folder named `AM scripts` on your desktop.
 ```
 
 `appman` generates these files for you. Here is a short video guide walking through the setup:
-
 
 [![YouTube video](https://img.youtube.com/vi/GQBhLXVmhCA/maxresdefault.jpg "YouTube video")](https://www.youtube.com/watch?v=GQBhLXVmhCA)
