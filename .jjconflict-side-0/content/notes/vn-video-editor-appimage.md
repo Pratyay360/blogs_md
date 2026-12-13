@@ -18,11 +18,11 @@ VN Video Editor (VlogNow) is a popular, free, easy-to-use video editor for creat
 
 Because there is no official Linux build, this unofficial AppImage uses Wine to run the Windows version of VN Video Editor on Linux without manual setup.
 
-![VN Video Editor project dashboard running on Linux](https://i.ibb.co/Ck0sRmB/image-png.png)
+![VN Video Editor project dashboard running on Linux](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/Ck0sRmB-image-png.png "VN Video Editor project dashboard running on Linux")
 
-![VN Video Editor multi-track timeline on Linux](https://i.ibb.co/BH9Kqndv/image-png.png)
+![VN Video Editor multi-track timeline on Linux](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/BH9Kqndv-image-png.png "VN Video Editor multi-track timeline on Linux")
 
-![VN Video Editor effects and export workspace on Linux](https://i.ibb.co/RGVxLzph/image-png.png)
+![VN Video Editor effects and export workspace on Linux](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/RGVxLzph-image-png.png "VN Video Editor effects and export workspace on Linux")
 
 > ⚠️ UNOFFICIAL COMMUNITY PROJECT  
 > This is a community project that packages VN Video Editor for Linux as a portable AppImage. It is not connected to, approved by, or sponsored by Ubiquiti Labs, VlogNow, or the official VN Video Editor developers.
