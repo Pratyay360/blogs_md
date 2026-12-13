@@ -1,5 +1,5 @@
 ---
-title: caddy with podman container lables
+title: Configure Caddy with Podman Container Labels
 description: >-
   Running caddy with container lables on podman ecosystem without tinkering with
   selinux.
