@@ -78,7 +78,7 @@ image matrix
 
 custom acme ca: [https://acme.zerossl.com/v2/DV90](https://acme.zerossl.com/v2/DV90)
 
-If `caddy.acme_ca` is omitted, Let's Encrypt will be used by default.
+If `caddy.acme_ca` Is omitted, Let's Encrypt will be used by default.
 
 
 
