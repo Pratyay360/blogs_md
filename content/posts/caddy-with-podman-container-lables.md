@@ -13,10 +13,13 @@ tags:
   - devops
 isCJKLanguage: false
 headless: false
+slug: caddy-with-podman-container-lables
 ---
 Why podman?
 
-Podman is an oci compatible container runtime 
+Podman is an oci compatible container runtime similar to docker, Similarity. Means both can run any container image identically. But Then what's the difference between these two? 
+
+Podman is generally used inside the userspace, means it is rootless, unlike docker. 
 
 
 
