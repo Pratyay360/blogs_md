@@ -29,7 +29,7 @@ Podman is generally rootless and used inside the [userspace/userland](https://ww
 
 Run the following series of commands to set your system for going ahead with podman and caddy container.
 
-To not mess with SELinux, but doing the usual way is not possible as port 80 and 443 comes under the privileged ports *0-1023*.
+To not mess with SELinux, but doing the usual way is not possible as port 80 and 443 comes under the privileged ports *0–1023*.
 
 So we will be forwarding traffic from port 80 and 443 to 8080 and 8443 respectively using [firewalld](https://www.redhat.com/en/blog/beginners-guide-firewalld).
 
