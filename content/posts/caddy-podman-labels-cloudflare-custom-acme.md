@@ -9,4 +9,4 @@ isCJKLanguage: false
 headless: false
 slug: caddy-podman-labels-cloudflare-custom-acme
 ---
-using caddy with podman labels with cloudflare proxy and custom acme provider
+In my past post I have already discussed [caddy-podman](https://github.com/Pratyay360/caddy-podman) which is a [caddy module](https://caddyserver.com/docs/modules/podman) authored by me with the assistance of llms.
