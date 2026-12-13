@@ -23,7 +23,7 @@ Now I am presenting you how to use that on production
 
 [repo of sample contaianers](https://codeberg.org/Pratyay360/containers)
 
-Plain podman caddy proxy
+vanilla podman caddy proxy
 
 ```dockerfile
 FROM docker.io/caddy:builder AS builder
