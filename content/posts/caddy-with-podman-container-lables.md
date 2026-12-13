@@ -1,6 +1,8 @@
 ---
 title: caddy with podman container lables
-description: ''
+description: >-
+  Running caddy with container lables on podman ecosystem without tinkering with
+  selinux.
 date: '2026-12-13T12:51:55Z'
 draft: true
 keywords:
@@ -19,13 +21,17 @@ slug: caddy-with-podman-container-lables
 
 Podman is an oci(open container initiative) compatible runtime, means it can run any container images identically but Then what's the difference between these run times like containerd, docker, podman etc.
 
-Podman is generally rootless and used inside the [userspace/userland](https://www.redhat.com/en/blog/architecting-containers-part-1-why-understanding-user-space-vs-kernel-space-matters), unlike docker or containerd, it is daemon less so no background service runs to manage and monitor the containers. Podman runs the containers and vanishes from the entire seen, If you run `killall podman` That won’t be killing the containers. Those are treated as independent processes.
+Podman is generally rootless and used inside the [userspace/userland](https://www.redhat.com/en/blog/architecting-containers-part-1-why-understanding-user-space-vs-kernel-space-matters), unlike docker or containerd, it is daemon less so no background service runs to manage and monitor the containers. Podman runs the containers and vanishes from the entire seen, If you run `killall podman` That won’t be killing the containers. Those are treated as independent processes. Podman uses systemd and quadlets as an alternative to daemon less architecture.
+
+In the entire approach our goal would be to use the system as rootless as possible.
+
+
 
 > What is SELinux?
 >
-> Security-Enhanced Linux (SELinux) is a [security](https://www.redhat.com/en/topics/security) architecture for [Linux® systems](https://www.redhat.com/en/topics/linux/what-is-linux) that allows administrators more control over who can access the system. It was originally developed by the United States National Security Agency (NSA) as a series of [patches](https://www.redhat.com/en/topics/linux/what-is-linux-kernel-live-patching) to the [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel) using Linux Security Modules (LSM).  
+> Security-Enhanced Linux (SELinux) is a [security](https://www.redhat.com/en/topics/security) architecture for [Linux® systems](https://www.redhat.com/en/topics/linux/what-is-linux) That allows administrators more control over who can access the system. It was originally developed by the United States National Security Agency (NSA) as a series of [patches](https://www.redhat.com/en/topics/linux/what-is-linux-kernel-live-patching) to the [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel) Using Linux Security Modules (LSM).  
 >
-> SELinux was released to the [open source](https://www.redhat.com/en/topics/open-source/what-is-open-source) community in 2000, and was integrated into the upstream Linux kernel in 2003.
+> SELinux was released to the [open source](https://www.redhat.com/en/topics/open-source/what-is-open-source) Community in 2000, and was integrated into the upstream Linux kernel in 2003.
 
 Run the following series of commands to set your system for going ahead with podman and caddy container.
 
@@ -54,7 +60,7 @@ sudo systemctl daemon-reload
 sudo systemctl reboot
 ```
 
-after reboot run the following command to check if podman is running properly
+After reboot run the following command to check if podman is running properly
 
 ```bash
 ls -lZ /run/user/1000/podman/podman.sock
@@ -120,9 +126,11 @@ networks:
     external: true
 ```
 
-with custom acme directory like zerossl `https://acme.zerossl.com/v2/DV90`
+With custom acme directory like zerossl `https://acme.zerossl.com/v2/DV90`
 
-BTW this is using a custom caddy image with cloudflare support as this includes cloudflare proxy support [quay.io/pratyay360/caddy-podman-cloudflare:latest](quay.io/pratyay360/caddy-podman-cloudflare:latest)
+By the way this is using a custom caddy image with Cloudflare support as this includes Cloudflare proxy support 
+
+[quay.io/pratyay360/caddy-podman-cloudflare:latest](quay.io/pratyay360/caddy-podman-cloudflare:latest)
 
 ```yaml
 name: server
@@ -160,7 +168,7 @@ networks:
     external: true
 ```
 
-and connecting container's compose files should be like 
+And connecting container's compose files should be like 
 
 ```yaml
 services:
