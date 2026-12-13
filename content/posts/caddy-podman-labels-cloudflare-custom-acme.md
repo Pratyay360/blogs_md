@@ -75,3 +75,94 @@ image matrix
 
 
 [repo producing these](https://github.com/Pratyay360/caddy-podman-container)
+
+custom acme ca: [https://acme.zerossl.com/v2/DV90](https://acme.zerossl.com/v2/DV90)
+
+If caddy.acme\_ca is omitted, Let's Encrypt will be used by default.
+
+
+
+```yaml
+name: server
+services:
+  caddy:
+    image: quay.io/pratyay360/caddy-podman-cloudflare:latest
+    user: "0:0"
+    container_name: caddy
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8080:80"
+      - "8443:443"
+    command: caddy run --config /etc/caddy/Caddyfile
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:Z
+      - ./caddy_data:/data:Z
+      - ./caddy_config:/config:Z
+      - "/run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock"
+    security_opt:
+      - label=disable
+    environment:
+      - CADDY_INGRESS_NETWORKS=server
+    labels:
+      caddy: ""
+      caddy.email: "${{ secrets.CADDY_EMAIL }}"
+      caddy.acme_ca: "https://acme.zerossl.com/v2/DV90"
+      caddy.tls_resolvers: "1.1.1.1 8.8.8.8"
+      caddy.acme_dns: "cloudflare ${{ secrets.CLOUDFLARE_API_TOKEN }}"
+    networks:
+      - server
+networks:
+  server:
+    name: server
+    driver: bridge
+    external: true
+
+```
+
+
+
+```json
+{
+    podman {
+        socket unix:///run/user/1000/podman/podman.sock
+        network server
+    }
+}
+
+```
+
+containers that will be using this 
+
+```yaml
+services:
+  ntfy:
+    image: docker.io/binwiederhier/ntfy
+    container_name: ntfy111
+    command: serve
+    env_file:
+      - .env
+    volumes:
+      - ./cache:/var/cache/ntfy:Z
+      - ./attachments:/var/cache/ntfy/attachments:Z
+      - ./lib:/var/lib/ntfy:Z
+    networks:
+      - server
+    restart: unless-stopped
+    labels:
+      - "caddy=ntfy.localhost"
+      - "caddy.reverse_proxy={{ upstreams 80 }}"
+
+networks:
+   server:
+     name: server
+     driver: bridge
+
+```
+
+
+
+&nbsp;
+
+&nbsp;
