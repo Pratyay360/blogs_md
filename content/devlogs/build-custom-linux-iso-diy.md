@@ -1,4 +1,4 @@
----
+                                ---
 title: 'A diy guide: Creating Your Own Custom Linux ISO'
 description: >-
   Streamline your tailored Linux ISO builds using GitHub Actions and custom
@@ -6,32 +6,35 @@ description: >-
 date: '2026-11-23T18:37:31Z'
 draft: false
 tags:
-  - bluebuild
-  - gofiles
-  - iso
-  - bootc
-  - linux
+
+- bluebuild
+- gofiles
+- iso
+- bootc
+- linux
 isCJKLanguage: false
 headless: false
 slug: build-custom-linux-iso-diy
+
 ---
+
 ## Prerequisites
 
-You should already have a bootc container build CI pipeline based on the [BlueBuild workshop](https://workshop.blue-build.org/). This post starts after that image build works. 
+You should already have a bootc container build CI pipeline based on the [BlueBuild workshop](https://workshop.blue-build.org/). This post starts after that image build works.
 
 GitHub Actions has enough compute to build the image. Artifact storage is the weak point, so this workflow uploads the finished ISO to a separate file host.
 
-![GitHub Actions storage limits](https://i.ibb.co/0p4PkZKF/image-png.png "GitHub Actions storage limits")
+![GitHub Actions storage limits](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/0p4PkZKF-image-png.png "GitHub Actions storage limits")
 
 The ISOs in this project are usually 5 to 6 gigabytes on an average. That is too large for an Actions artifact.
 
-![Example ISO size](https://i.ibb.co/Z1vLMRrM/image-png.png "Example ISO size")
+![Example ISO size](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/Z1vLMRrM-image-png.png "Example ISO size")
 
 A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFiles](https://gofile.io/).
 
-![file manager in gofiles](https://i.ibb.co/dsX58gsQ/image-png.png "file manager in gofiles")
+![file manager in gofiles](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/dsX58gsQ-image-png.png "file manager in gofiles")
 
-![latest iso](https://i.ibb.co/YTLxw7Tv/image-png.png "latest iso")
+![latest iso](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/YTLxw7Tv-image-png.png "latest iso")
 
 ## What the BlueBuild action does
 
@@ -211,17 +214,17 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 
 create an account on [gofile.io](https://gofile.io/)   And store the API KEY securely as `GOFILE_TOKEN`
 
-![apikey](https://i.ibb.co/yc0SwnVd/image-png.png)
+![apikey](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/yc0SwnVd-image-png.png)
 
-Store the API key in repository secret 
+Store the API key in repository secret
 
-![GoFile storage overview](https://i.ibb.co/GQDrgfbC/image-png.png)
+![GoFile storage overview](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/GQDrgfbC-image-png.png)
 
 and account id as  `GOFILE_ACCOUNT_ID`  
 
-![accountid](https://i.ibb.co/GvXCKp0K/image-png.png)
+![accountid](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/GvXCKp0K-image-png.png)
 
-![add secrets](https://i.ibb.co/LXFkPdWY/2026-11-25-01-46-21-p-m-Github-Demo.gif)
+![add secrets](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/LXFkPdWY-2026-11-25-01-46-21-p-m-Github-Demo.gif)
 
 ```bash
 .
@@ -234,7 +237,7 @@ and account id as  `GOFILE_ACCOUNT_ID`
 
 ```
 
-list of scripts 
+list of scripts
 
 1. `.github/scripts/common.sh`
 
@@ -282,7 +285,7 @@ step_summary() {
 }
 ```
 
-2. `.github/scripts/extract-image-name.sh`
+1. `.github/scripts/extract-image-name.sh`
 
 ```bash
 #!/usr/bin/env bash
@@ -302,7 +305,7 @@ log "Image: $IMAGE -> name: $NAME"
 github_output "name=$NAME"
 ```
 
-3. `.github/scripts/generate-iso.sh`
+1. `.github/scripts/generate-iso.sh`
 
 ```bash
 #!/usr/bin/env bash
@@ -345,7 +348,7 @@ ls -lh "$ISO_PATH"
 github_output "iso-output-path=$ISO_PATH"
 ```
 
-4. `.github/scripts/upload.sh`
+1. `.github/scripts/upload.sh`
 
 ```bash
 #!/usr/bin/env bash
@@ -395,8 +398,6 @@ github_output "qrcode=$QRCODE"
 log "GoFile URL: $URL"
 log "GoFile QR:  $QRCODE"
 ```
-
-
 
 &nbsp;
 
@@ -488,6 +489,4 @@ jobs:
         run: ./.github/scripts/write-job-summary.sh
 ```
 
-
-
-![iso qr codes](https://i.ibb.co/gbzYqYSC/image-png.png "iso qr codess")
+![iso qr codes](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/gbzYqYSC-image-png.png "iso qr codess")

@@ -22,14 +22,12 @@ The editor also supports drag and drop placement of directives, packages so comp
 
 Creating configuration files can be challenging, particularly when rules become complex. Caddy Configuration Generator helps make the process more approachable by providing a visual &amp; interactive way to build configurations.
 
+![caddy config generator](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/Cpdzr4mz-image-png.png "caddy config generator")
 
+![features](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/69v8TZy-image-png.png "features")
 
-![caddy config generator](https://i.ibb.co/Cpdzr4mz/image-png.png "caddy config generator")
+![flow diagram](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/1fZTh1p0-image-png.png "flow diagram")
 
-![features](https://i.ibb.co/69v8TZy/image-png.png "features")
+![flow diagram2](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/bjtgjVhx-image-png.png "flow diagram2")
 
-![flow diagram](https://i.ibb.co/1fZTh1p0/image-png.png "flow diagram")
-
-![flow diagram2](https://i.ibb.co/bjtgjVhx/image-png.png "flow diagram2")
-
-![resultant caddy.json](https://i.ibb.co/svC5kgwT/image-png.png "resultant caddy.json")
+![resultant caddy.json](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/svC5kgwT-image-png.png "resultant caddy.json")

@@ -15,6 +15,7 @@ isCJKLanguage: false
 headless: false
 slug: making-toolbox-containers-fun
 ---
+
 ## Toolbox Export: Run GUI Apps from Containers Like Native Programs
 
 `toolbox-export` Is a small utility that creates wrapper scripts and `.desktop` Entries for applications installed inside a Toolbox container, so they launch from your host's app menu or terminal exactly like native programs no manual `.desktop` File editing required.
@@ -115,7 +116,7 @@ toolbox-export code        # VS Code: CLI wrapper + desktop entry
 toolbox-export firefox     # GUI app: desktop entry + binary wrapper
 ```
 
-3. Done. The app now launches from your host app menu or terminal — even playing hardware-accelerated video from a browser installed inside the container.
+1. Done. The app now launches from your host app menu or terminal — even playing hardware-accelerated video from a browser installed inside the container.
 
 To clean up later:
 
@@ -129,8 +130,7 @@ This removes both the binary wrapper and the desktop entry, leaving no residue o
 
 Almost nothing holds an application back from running inside a container. Practical exceptions include tools that need direct hardware access, such as:
 
-- `airmon-ng` And other networking related tools
-- Wireshark in raw-capture mode (without proper group/udev setup)
+- `airmon-ng` And other networking related tools like Wireshark don't works
 - GPU compute tools without device pass through configured
 
 For everyday desktop software editors, browsers, media players, terminals toolbox-export handles everything automatically.

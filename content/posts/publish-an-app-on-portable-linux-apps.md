@@ -17,7 +17,7 @@ slug: publish-an-app-on-portable-linux-apps
 ---
 ## Portable Linux Apps
 
-[Portable Linux Apps](https://portable-linux-apps.github.io/) Is an AUR-inspired AppImage software center.
+[Portable Linux Apps](https://portable-linux-apps.github.io/) Is an AUR inspired AppImage software center.
 
 [![portable linux apps](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/27jmxwrv-ppppppppppppppppppp-png.png "Portable linux apps")](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
