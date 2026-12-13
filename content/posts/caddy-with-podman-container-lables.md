@@ -23,6 +23,12 @@ Podman is an oci(open container initiative) compatible runtime, means it can run
 
 Podman is generally rootless and used inside the [userspace/userland](https://www.redhat.com/en/blog/architecting-containers-part-1-why-understanding-user-space-vs-kernel-space-matters), unlike docker or containerd, it is daemon less so no background service runs to manage and monitor the containers. Podman runs the containers and vanishes from the entire seen, If you run `killall podman` That won’t be killing the containers. Those are treated as independent processes. Podman uses [systemd](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/chap-managing_services_with_systemd) And [quadlets](https://www.redhat.com/en/blog/quadlet-podman) As an alternative to docker’s background process architecture.
 
+[caddy-podman on caddy’s official docs.](https://caddyserver.com/docs/modules/podman)
+
+[caddy-podman repo](https://github.com/Pratyay360/caddy-podman)
+
+
+
 In the entire approach our goal would be to use the system as rootless as possible.
 
 
