@@ -21,7 +21,7 @@ In my past post I have already discussed [caddy-podman](https://github.com/Praty
 
 Now I am presenting you how to use that on production 
 
-[repo of sample contaianers](https://codeberg.org/Pratyay360/containers)
+[repo of sample contaianer](https://codeberg.org/Pratyay360/containers)
 
 vanilla podman caddy proxy
 
