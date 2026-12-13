@@ -4,7 +4,7 @@ description: >-
   Running caddy with container lables on podman ecosystem without tinkering with
   selinux.
 date: '2026-12-13T12:51:55Z'
-draft: true
+draft: false
 keywords:
   - caddy
   - podman
