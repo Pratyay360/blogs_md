@@ -17,13 +17,11 @@ isCJKLanguage: false
 headless: false
 slug: caddy-podman-labels-cloudflare-custom-acme
 ---
-In my past post I have already discussed [caddy-podman](https://github.com/Pratyay360/caddy-podman) which is a [caddy module](https://caddyserver.com/docs/modules/podman) Authored by me with the assistance of LLMs.
+I previously covered [caddy-podman](https://github.com/Pratyay360/caddy-podman), the Caddy module I authored (with LLM help). Here’s how to run it in production.
 
-Now I am presenting you how to use that on production 
+Sample containers live at [codeberg.org/Pratyay360/containers](https://codeberg.org/Pratyay360/containers). Images are built from [github.com/Pratyay360/caddy-podman-container](https://github.com/Pratyay360/caddy-podman-container).
 
-[repo of sample contaianer](https://codeberg.org/Pratyay360/containers)
-
-vanilla podman caddy proxy
+### Vanilla Podman Caddy proxy
 
 ```dockerfile
 FROM docker.io/caddy:builder AS builder
@@ -32,20 +30,16 @@ LABEL org.opencontainers.image.authors="pratyay360<pratyaymustafi@outlook.com>" 
       org.opencontainers.image.source="https://github.com/Pratyay360/caddy-podman-container"
 
 RUN apk add --no-cache gcc musl-dev
-
 ENV CGO_ENABLED=0
 
 RUN XCADDY_GO_BUILD_FLAGS="-ldflags '-w -s' -trimpath -tags nobadger,nomysql,nopgx,containers_image_openpgp" \
   xcaddy build --with github.com/Pratyay360/caddy-podman --output /usr/bin/caddy
 
-
 FROM docker.io/caddy:alpine
 COPY --from=builder /usr/bin/caddy /usr/bin/caddy
 ```
 
-
-
-Cloudflare + podman caddy proxy 
+### Cloudflare + Podman Caddy proxy
 
 ```dockerfile
 FROM docker.io/caddy:builder AS builder
@@ -60,48 +54,41 @@ RUN XCADDY_GO_BUILD_FLAGS="-ldflags '-w -s' -trimpath -tags nobadger,nomysql,nop
   --with github.com/caddy-dns/cloudflare \
   --output /usr/bin/caddy
 
-
 FROM docker.io/caddy:alpine
 COPY --from=builder /usr/bin/caddy /usr/bin/caddy
 ```
 
-image matrix
+### Image matrix
 
 
-|                               | github container registry                           | [quay.io](http://quay.io) registry           | docker hub                                            |
-| ----------------------------- | --------------------------------------------------- | -------------------------------------------- | ----------------------------------------------------- |
-| caddy cloudflare podman proxy | `ghcr.io/pratyay360/caddy-podman-cloudflare:latest` | `quay.io/pratyay360/caddy-podman-cloudflare` | `docker.io/pratyay360/caddy-podman-cloudflare:latest` |
-| caddy podman proxy            | `ghcr.io/pratyay360/caddy-podman:latest`            | `quay.io/pratyay360/caddy-podman:latest`     | `docker.io/pratyay360/caddy-podman:latest`            |
+|                         | GHCR                                                | Quay                                         | Docker Hub                                            |
+| ----------------------- | --------------------------------------------------- | -------------------------------------------- | ----------------------------------------------------- |
+| caddy-cloudflare-podman | `ghcr.io/pratyay360/caddy-podman-cloudflare:latest` | `quay.io/pratyay360/caddy-podman-cloudflare` | `docker.io/pratyay360/caddy-podman-cloudflare:latest` |
+| caddy-podman            | `ghcr.io/pratyay360/caddy-podman:latest`            | `quay.io/pratyay360/caddy-podman:latest`     | `docker.io/pratyay360/caddy-podman:latest`            |
 
 
-[repo producing these](https://github.com/Pratyay360/caddy-podman-container)
+### Production compose (Cloudflare + ZeroSSL)
 
-custom acme ca: [https://acme.zerossl.com/v2/DV90](https://acme.zerossl.com/v2/DV90)
-
-If `caddy.acme_ca` Is omitted, Let's Encrypt will be used by default.
-
-read more about acme [here](https://en.wikipedia.org/wiki/Automatic_Certificate_Management_Environment) 
+Custom ACME CA: `https://acme.zerossl.com/v2/DV90`  
+(Omit `caddy.acme_ca` to use Let’s Encrypt.)
 
 ```yaml
 name: server
 services:
   caddy:
     image: quay.io/pratyay360/caddy-podman-cloudflare:latest
-    user: "0:0"
+    user: "1000:1000"
     container_name: caddy
     restart: unless-stopped
-    env_file:
-      - .env
-    ports:
-      - "8080:80"
-      - "8443:443"
+    env_file: [.env]
+    ports: ["8080:80", "8443:443"]
     command: caddy run --config /etc/caddy/Caddyfile
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:Z
       - ./caddy_data:/data:Z
       - ./caddy_config:/config:Z
-      - "/run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock"
-    security_opt:
+      - /run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock
+    security_opt: 
       - label=disable
     environment:
       - CADDY_INGRESS_NETWORKS=server
@@ -111,17 +98,15 @@ services:
       caddy.acme_ca: "https://acme.zerossl.com/v2/DV90"
       caddy.tls_resolvers: "1.1.1.1 8.8.8.8"
       caddy.acme_dns: "cloudflare ${{ secrets.CLOUDFLARE_API_TOKEN }}"
-    networks:
-      - server
+    networks: [server]
 networks:
   server:
     name: server
     driver: bridge
     external: true
-
 ```
 
-
+Caddy global options:
 
 ```json
 {
@@ -130,10 +115,9 @@ networks:
         network server
     }
 }
-
 ```
 
-containers that will be using this 
+### Example service (ntfy)
 
 ```yaml
 services:
@@ -141,28 +125,19 @@ services:
     image: docker.io/binwiederhier/ntfy
     container_name: ntfy111
     command: serve
-    env_file:
+    env_file: 
       - .env
     volumes:
       - ./cache:/var/cache/ntfy:Z
       - ./attachments:/var/cache/ntfy/attachments:Z
       - ./lib:/var/lib/ntfy:Z
-    networks:
-      - server
+    networks: [server]
     restart: unless-stopped
     labels:
       - "caddy=ntfy.localhost"
       - "caddy.reverse_proxy={{ upstreams 80 }}"
-
 networks:
-   server:
-     name: server
-     driver: bridge
-
+  server:
+    name: server
+    driver: bridge
 ```
-
-
-
-&nbsp;
-
-&nbsp;
