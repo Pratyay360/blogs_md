@@ -19,7 +19,7 @@ Why podman?
 
 Podman is an oci compatible container runtime similar to docker, Similarity. Means both can run any container image identically. But Then what's the difference between these two? 
 
-Podman is generally used inside the userspace, means it is rootless, unlike docker. 
+Podman is generally used inside the userspace, means it is rootless, unlike docker. And it is daemon less means no background service, runs continuously in the background to manage and monitor the containers.  
 
 
 
