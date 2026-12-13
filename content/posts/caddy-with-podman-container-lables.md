@@ -15,15 +15,13 @@ isCJKLanguage: false
 headless: false
 slug: caddy-with-podman-container-lables
 ---
-Why podman?
+### Why podman?
 
-Podman is an oci compatible container runtime similar to docker, Similarity. Means both can run any container image identically. But Then what's the difference between these two? 
+Podman is an oci(open container initiative) compatible runtime, means it can run any container images identically but Then what's the difference between these run times like containerd, docker, podman etc.
 
-Podman is generally used inside the userspace, means it is rootless, unlike docker. And it is daemon less means no background service, runs continuously in the background to manage and monitor the containers.  
+Podman is generally rootless and used inside the [userspace/userland](https://www.redhat.com/en/blog/architecting-containers-part-1-why-understanding-user-space-vs-kernel-space-matters), unlike docker or containerd, it is daemon less so no background service runs to manage and monitor the containers. Podman runs the containers and vanishes from the entire seen, If you run `killall podman`  that won’t kill the containers. Those are treated as independent processes. 
 
 
-
-&nbsp;
 
 > What is SELinux?
 >
