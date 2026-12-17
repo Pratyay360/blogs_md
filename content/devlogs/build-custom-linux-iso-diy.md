@@ -14,6 +14,16 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: build-custom-linux-iso-diy
+keywords:
+  - bootc
+  - iso
+  - os
+  - operating
+  - system
+  - bootc
+  - alma
+  - rhel
+  - fedora
 ---
 ## Prerequisites
 
