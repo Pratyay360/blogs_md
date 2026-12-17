@@ -1,5 +1,5 @@
 ---
-title: A layman's guide to build a personalized Linux iso's
+title: A layman's guide to build a personalized Linux iso
 description: >-
   Streamline your tailored Linux ISO builds using GitHub Actions and custom
   bootc images.
@@ -65,13 +65,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The Sigstore/cosign secret used to sign the image.
 >
-> Example:              `${{ secrets.COSIGN_PRIVATE_KEY }}`
+> Example:               `${{ secrets.COSIGN_PRIVATE_KEY }}`
 >
 > ### `cosign_public_key:` **(optional)**
 >
 > The public key, but passed as env.
 >
-> Example:              `${{ secrets.COSIGN_PUBLIC_KEY }}`
+> Example:               `${{ secrets.COSIGN_PUBLIC_KEY }}`
 >
 > Default: “
 >
@@ -85,7 +85,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The token used to sign into the container registry.
 >
-> Example:              `${{ github.token }}`
+> Example:               `${{ github.token }}`
 >
 > Default: “
 >
@@ -93,13 +93,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The username used to sign into the container registry.
 >
-> Default:              `${{ github.repository_owner }}`
+> Default:               `${{ github.repository_owner }}`
 >
 > ### `pr_event_number:` **(required)**
 >
 > The event number used to tag images pushed from pull requests.
 >
-> Example:              `${{ github.event.number }}`
+> Example:               `${{ github.event.number }}`
 >
 > ### `maximize_build_space:` **(optional)**
 >
@@ -129,7 +129,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > Example: `ublue-os`
 >
-> Default:              `${{ github.repository_owner }}`
+> Default:               `${{ github.repository_owner }}`
 >
 > ### `chunkah:` **(optional)**
 >
