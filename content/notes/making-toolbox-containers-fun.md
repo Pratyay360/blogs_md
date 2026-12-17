@@ -15,7 +15,7 @@ isCJKLanguage: false
 headless: false
 slug: making-toolbox-containers-fun
 ---
-## Toolbox Export: Run GUI Apps from Containers Like Native Programs
+### Toolbox Export: Run GUI Apps from Containers Like Native Programs
 
 `toolbox-export` Is a small utility that creates wrapper scripts and `.desktop` Entries for applications installed inside a Toolbox container, so they launch from your host's app menu or terminal exactly like native programs no manual `.desktop` File editing required.
 
