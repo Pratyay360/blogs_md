@@ -1,5 +1,5 @@
 ---
-title: Using Google Sheets as a Database
+title: Using google sheets as a database
 description: >-
   A hands on guide to use Google Sheets as a lightweight database, preserved
   from the Hashnode.
@@ -16,7 +16,6 @@ tags:
   - googlesheet
   - database
 ---
-
 ## How to Use Google Sheets as a Database: A Complete Guide
 
 ### Introduction :-
