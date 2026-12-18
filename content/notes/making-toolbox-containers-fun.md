@@ -129,8 +129,6 @@ This removes both the binary wrapper and the desktop entry, leaving no residue o
 
 Almost nothing holds an application back from running inside a container. Practical exceptions include tools that need direct hardware access, such as:
 
-- `airmon-ng` And other networking related tools
-- Wireshark in raw-capture mode (without proper group/udev setup)
-- GPU compute tools without device pass through configured
+- `airmon-ng` And other networking related tools like `wireshark` 
 
 For everyday desktop software editors, browsers, media players, terminals toolbox-export handles everything automatically.
