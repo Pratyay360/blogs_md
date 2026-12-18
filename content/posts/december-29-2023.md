@@ -1,8 +1,8 @@
 ---
 title: Using google sheets as a database
 description: >-
-  A hands on guide to use Google Sheets as a lightweight database, preserved
-  from the Hashnode.
+  A hands on guide to use google sheets as a lightweight database, preserved
+  from the hashnode.
 date: '2023-12-29T14:55:00Z'
 draft: false
 weight: 0
