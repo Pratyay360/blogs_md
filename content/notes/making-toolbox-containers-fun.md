@@ -1,7 +1,7 @@
 ---
 title: Toolbox-export making toolbox containers accessable
 description: >-
-  using toolbox export to make toolbox containers more approachable with
+  Using toolbox-export to make toolbox containers more approachable with
   smoother user experience.
 date: '2026-11-29T15:12:53Z'
 draft: false
