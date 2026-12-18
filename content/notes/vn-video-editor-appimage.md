@@ -90,4 +90,4 @@ Copyright concerns? Email [pratyaymustafi@outlook.com](mailto:pratyaymustafi@out
 - [GitHub Releases](https://github.com/Pratyay360/vn-appimage/releases)
 - [VN official site](https://vlognow.me/)
 
-[![null](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/648652562-4bf17a28-cbb7-46d4-be38-a79f4bcc4513-png.png)](https://portable-linux-apps.github.io/en/app/vn.html)
+[![appimage](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/648652562-4bf17a28-cbb7-46d4-be38-a79f4bcc4513-png.png)](https://portable-linux-apps.github.io/en/app/vn.html)
