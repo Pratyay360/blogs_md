@@ -115,7 +115,7 @@ toolbox-export code        # VS Code: CLI wrapper + desktop entry
 toolbox-export firefox     # GUI app: desktop entry + binary wrapper
 ```
 
-3. Done. The app now launches from your host app menu or terminal even playing hardware-accelerated video from a browser installed inside the container.
+3. Done. The app now launches from your host app menu or terminal even playing hardware accelerated video from a browser installed inside the container.
 
 To clean up later:
 
