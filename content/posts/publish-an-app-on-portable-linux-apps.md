@@ -19,7 +19,7 @@ slug: publish-an-app-on-portable-linux-apps
 
 [Portable Linux Apps](https://portable-linux-apps.github.io/) Is an AUR-inspired AppImage software center.
 
-![portable linux apps](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/ppppppppppppppppppp-png-38161f.png "portable linux apps")
+![portable Linux apps](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/ppppppppppppppppppp-png-38161f.png "portable Linux apps")
 
 To submit an app, you need an AppStream metadata file, which you can generate with the [AppStream meta info Creator](https://www.freedesktop.org/software/appstream/metainfocreator/#/).
 
