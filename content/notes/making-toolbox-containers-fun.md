@@ -67,7 +67,7 @@ You can do this manually — copy the `.desktop` file to `~/.local/share/applica
 
 ## How `toolbox-export` Works
 
-`toolbox-export` Is a batteries-included utility that performs all the necessary actions automatically. For any app installed inside a container, it:
+`toolbox-export` Is a batteries included utility that performs all the necessary actions automatically. For any app installed inside a container, it:
 
 1. Creates a *binary wrapper* On the host (so you can type `code` From any terminal).
 2. Creates a *desktop entry* (so the app shows up in your launcher with its icon).
