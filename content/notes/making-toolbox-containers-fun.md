@@ -115,7 +115,7 @@ toolbox-export code        # VS Code: CLI wrapper + desktop entry
 toolbox-export firefox     # GUI app: desktop entry + binary wrapper
 ```
 
-3. Done. The app now launches from your host app menu or terminal — even playing hardware-accelerated video from a browser installed inside the container.
+3. Done. The app now launches from your host app menu or terminal even playing hardware-accelerated video from a browser installed inside the container.
 
 To clean up later:
 
@@ -125,7 +125,7 @@ toolbox-export -r code
 
 This removes both the binary wrapper and the desktop entry, leaving no residue on your host.
 
-## limitations
+## Limitations
 
 Almost nothing holds an application back from running inside a container. Practical exceptions include tools that need direct hardware access, such as:
 
