@@ -35,7 +35,7 @@ GitHub Actions has enough compute to build the image. Artifact storage is the we
 
 The ISOs in this project are usually 5 to 6 gigabytes on an average. That is too large for an Actions artifact.
 
-![Example ISO size](https://i.ibb.co/Z1vLMRrM/image-png.png "Example ISO size")
+![Example ISO size](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-png-14.png "Example ISO size")
 
 A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFiles](https://gofile.io/).
 
@@ -65,13 +65,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The Sigstore/cosign secret used to sign the image.
 >
-> Example:                   `${{ secrets.COSIGN_PRIVATE_KEY }}`
+> Example:                     `${{ secrets.COSIGN_PRIVATE_KEY }}`
 >
 > ### `cosign_public_key:` **(optional)**
 >
 > The public key, but passed as env.
 >
-> Example:                   `${{ secrets.COSIGN_PUBLIC_KEY }}`
+> Example:                     `${{ secrets.COSIGN_PUBLIC_KEY }}`
 >
 > Default: “
 >
@@ -85,7 +85,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The token used to sign into the container registry.
 >
-> Example:                   `${{ github.token }}`
+> Example:                     `${{ github.token }}`
 >
 > Default: “
 >
@@ -93,13 +93,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The username used to sign into the container registry.
 >
-> Default:                   `${{ github.repository_owner }}`
+> Default:                     `${{ github.repository_owner }}`
 >
 > ### `pr_event_number:` **(required)**
 >
 > The event number used to tag images pushed from pull requests.
 >
-> Example:                   `${{ github.event.number }}`
+> Example:                     `${{ github.event.number }}`
 >
 > ### `maximize_build_space:` **(optional)**
 >
@@ -129,7 +129,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > Example: `ublue-os`
 >
-> Default:                   `${{ github.repository_owner }}`
+> Default:                     `${{ github.repository_owner }}`
 >
 > ### `chunkah:` **(optional)**
 >
