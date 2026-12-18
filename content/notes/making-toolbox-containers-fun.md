@@ -1,8 +1,8 @@
 ---
-title: Toolbox-export making toolbox containers fun
+title: Toolbox-export making toolbox containers accessable
 description: >-
-  using Toolbox Export to enviournment more approachable with smoother user
-  experience.
+  Using toolbox-export to make toolbox containers more approachable with
+  smoother user experience.
 date: '2026-11-29T15:12:53Z'
 draft: false
 tags:
@@ -15,8 +15,7 @@ isCJKLanguage: false
 headless: false
 slug: making-toolbox-containers-fun
 ---
-
-## Toolbox Export: Run GUI Apps from Containers Like Native Programs
+### Toolbox Export: Run GUI Apps from Containers Like Native Programs
 
 `toolbox-export` Is a small utility that creates wrapper scripts and `.desktop` Entries for applications installed inside a Toolbox container, so they launch from your host's app menu or terminal exactly like native programs no manual `.desktop` File editing required.
 
@@ -68,7 +67,7 @@ You can do this manually — copy the `.desktop` file to `~/.local/share/applica
 
 ## How `toolbox-export` Works
 
-`toolbox-export` Is a batteries-included utility that performs all the necessary actions automatically. For any app installed inside a container, it:
+`toolbox-export` Is a batteries included utility that performs all the necessary actions automatically. For any app installed inside a container, it:
 
 1. Creates a *binary wrapper* On the host (so you can type `code` From any terminal).
 2. Creates a *desktop entry* (so the app shows up in your launcher with its icon).
@@ -116,7 +115,7 @@ toolbox-export code        # VS Code: CLI wrapper + desktop entry
 toolbox-export firefox     # GUI app: desktop entry + binary wrapper
 ```
 
-1. Done. The app now launches from your host app menu or terminal — even playing hardware-accelerated video from a browser installed inside the container.
+3. Done. The app now launches from your host app menu or terminal even playing hardware accelerated video from a browser installed inside the container.
 
 To clean up later:
 
@@ -126,11 +125,10 @@ toolbox-export -r code
 
 This removes both the binary wrapper and the desktop entry, leaving no residue on your host.
 
-## limitations
+## Limitations
 
 Almost nothing holds an application back from running inside a container. Practical exceptions include tools that need direct hardware access, such as:
 
-- `airmon-ng` And other networking related tools like Wireshark don't works
-- GPU compute tools without device pass through configured
+- `airmon-ng` And other networking related tools like `wireshark` 
 
-For everyday desktop software editors, browsers, media players, terminals toolbox-export handles everything automatically.
+For everyday desktop software editors, browsers, media players, terminals [toolbox-export](https://github.com/Pratyay360/toolbox-export) handles everything automatically.

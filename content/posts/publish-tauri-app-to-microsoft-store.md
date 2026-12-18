@@ -1,5 +1,5 @@
 ---
-title: Release an app built with Tauri on the microsoft store
+title: Release any app built with tauri on the microsoft store
 description: >-
   Learn how to distribute a tauriv2 app through the microsoft store and
   submitting your app in partner center.

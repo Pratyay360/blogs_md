@@ -1,8 +1,8 @@
 ---
-title: Setting up Self Hosted VPN using only GitHub Education Pack for free
+title: Host Your Own VPN for Free with the GitHub Student Plan
 description: >-
-  Explore this step by step guide to using the GitHub Student Developer Pack to
-  set up a self hosted VPN, including the key tools and configuration steps.
+  Learn how to use GitHub Student Pack benefits to set up your own hosted VPN,
+  with a comprehensive guide to the tools and configuration. 
 date: '2022-12-13T00:00:00Z'
 draft: false
 tags:
@@ -13,6 +13,12 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: 13december2022
+keywords:
+  - github
+  - digitalocean
+  - opensource
+  - education
+  - vpn
 ---
 ## Step by Step Guide to Setting Up a Free Self Hosted VPN Using GitHub Education Pack
 

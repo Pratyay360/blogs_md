@@ -1,34 +1,41 @@
-                                ---
-title: 'A diy guide: Creating Your Own Custom Linux ISO'
+---
+title: A layman's guide to build a personalized linux iso
 description: >-
   Streamline your tailored Linux ISO builds using GitHub Actions and custom
   bootc images.
 date: '2026-11-23T18:37:31Z'
 draft: false
 tags:
-
-- bluebuild
-- gofiles
-- iso
-- bootc
-- linux
+  - bluebuild
+  - gofiles
+  - iso
+  - bootc
+  - linux
 isCJKLanguage: false
 headless: false
 slug: build-custom-linux-iso-diy
-
+keywords:
+  - bootc
+  - iso
+  - os
+  - operating
+  - system
+  - bootc
+  - alma
+  - rhel
+  - fedora
 ---
-
 ## Prerequisites
 
-You should already have a bootc container build CI pipeline based on the [BlueBuild workshop](https://workshop.blue-build.org/). This post starts after that image build works.
+You should already have a bootc container build CI pipeline based on the [BlueBuild workshop](https://workshop.blue-build.org/). This post starts after that image build works. 
 
 GitHub Actions has enough compute to build the image. Artifact storage is the weak point, so this workflow uploads the finished ISO to a separate file host.
 
-![GitHub Actions storage limits](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/0p4PkZKF-image-png.png "GitHub Actions storage limits")
+![GITHUB ACTIONS](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-png-9.png)
 
 The ISOs in this project are usually 5 to 6 gigabytes on an average. That is too large for an Actions artifact.
 
-![Example ISO size](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/Z1vLMRrM-image-png.png "Example ISO size")
+![Example ISO size](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-png-14.png "Example ISO size")
 
 A small object storage will not cover a file size of 5 6 gigabytes it would be hell lot of expensive. I wanted something cheap and low maintenance (do once and forget), so this workflow uploads the finished ISO file to [GoFiles](https://gofile.io/).
 
@@ -58,13 +65,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The Sigstore/cosign secret used to sign the image.
 >
-> Example:            `${{ secrets.COSIGN_PRIVATE_KEY }}`
+> Example:                     `${{ secrets.COSIGN_PRIVATE_KEY }}`
 >
 > ### `cosign_public_key:` **(optional)**
 >
 > The public key, but passed as env.
 >
-> Example:            `${{ secrets.COSIGN_PUBLIC_KEY }}`
+> Example:                     `${{ secrets.COSIGN_PUBLIC_KEY }}`
 >
 > Default: “
 >
@@ -78,7 +85,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The token used to sign into the container registry.
 >
-> Example:            `${{ github.token }}`
+> Example:                     `${{ github.token }}`
 >
 > Default: “
 >
@@ -86,13 +93,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The username used to sign into the container registry.
 >
-> Default:            `${{ github.repository_owner }}`
+> Default:                     `${{ github.repository_owner }}`
 >
 > ### `pr_event_number:` **(required)**
 >
 > The event number used to tag images pushed from pull requests.
 >
-> Example:            `${{ github.event.number }}`
+> Example:                     `${{ github.event.number }}`
 >
 > ### `maximize_build_space:` **(optional)**
 >
@@ -122,7 +129,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > Example: `ublue-os`
 >
-> Default:            `${{ github.repository_owner }}`
+> Default:                     `${{ github.repository_owner }}`
 >
 > ### `chunkah:` **(optional)**
 >
@@ -216,7 +223,7 @@ create an account on [gofile.io](https://gofile.io/)   And store the API KEY sec
 
 ![apikey](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/yc0SwnVd-image-png.png)
 
-Store the API key in repository secret
+Store the API key in repository secret 
 
 ![GoFile storage overview](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/GQDrgfbC-image-png.png)
 
@@ -237,7 +244,7 @@ and account id as  `GOFILE_ACCOUNT_ID`
 
 ```
 
-list of scripts
+list of scripts 
 
 1. `.github/scripts/common.sh`
 
@@ -285,7 +292,7 @@ step_summary() {
 }
 ```
 
-1. `.github/scripts/extract-image-name.sh`
+2. `.github/scripts/extract-image-name.sh`
 
 ```bash
 #!/usr/bin/env bash
@@ -305,7 +312,7 @@ log "Image: $IMAGE -> name: $NAME"
 github_output "name=$NAME"
 ```
 
-1. `.github/scripts/generate-iso.sh`
+3. `.github/scripts/generate-iso.sh`
 
 ```bash
 #!/usr/bin/env bash
@@ -348,7 +355,7 @@ ls -lh "$ISO_PATH"
 github_output "iso-output-path=$ISO_PATH"
 ```
 
-1. `.github/scripts/upload.sh`
+4. `.github/scripts/upload.sh`
 
 ```bash
 #!/usr/bin/env bash
@@ -398,6 +405,8 @@ github_output "qrcode=$QRCODE"
 log "GoFile URL: $URL"
 log "GoFile QR:  $QRCODE"
 ```
+
+
 
 &nbsp;
 
@@ -489,4 +498,4 @@ jobs:
         run: ./.github/scripts/write-job-summary.sh
 ```
 
-![iso qr codes](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/gbzYqYSC-image-png.png "iso qr codess")
+![iso qr codes](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-png.png "iso qr codess")
