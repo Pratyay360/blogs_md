@@ -21,7 +21,7 @@ I previously covered [caddy-podman](https://github.com/Pratyay360/caddy-podman),
 
 Sample containers live at [codeberg.org/Pratyay360/containers](https://codeberg.org/Pratyay360/containers). Images are built from [github.com/Pratyay360/caddy-podman-container](https://github.com/Pratyay360/caddy-podman-container).
 
-### Vanilla Podman Caddy proxy
+### Vanilla podman caddy proxy
 
 ```dockerfile
 FROM docker.io/caddy:builder AS builder
@@ -70,7 +70,7 @@ COPY --from=builder /usr/bin/caddy /usr/bin/caddy
 ### Production compose (Cloudflare + ZeroSSL)
 
 Custom ACME CA: `https://acme.zerossl.com/v2/DV90`  
-(Omit `caddy.acme_ca` to use Let’s Encrypt.)
+(Omit `caddy.acme_ca` To use Let’s Encrypt.)
 
 ```yaml
 name: server
@@ -106,7 +106,7 @@ networks:
     external: true
 ```
 
-Caddy global options:
+caddy global options:
 
 ```json
 {
