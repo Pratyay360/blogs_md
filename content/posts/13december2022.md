@@ -1,5 +1,5 @@
 ---
-title: Host Your Own VPN for Free with the GitHub Student Plan
+title: Self Host your own vpn for free with the gitHub student plan
 description: >-
   Learn how to use GitHub Student Pack benefits to set up your own hosted VPN,
   with a comprehensive guide to the tools and configuration. 
