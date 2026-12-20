@@ -72,7 +72,7 @@ You can manage desktop integration and updates using an AppImage manager such as
 - Export presets for YouTube, Shorts, and TikTok
 - No watermarks and no ads
 
-Releases also ship with a `.zsync` file so AppImage managers such as [Gear Lever](http://gearlever.mijorus.it/) can apply delta updates.
+Releases also ship with a `.zsync` File so AppImage managers such as [Gear Lever](http://gearlever.mijorus.it/) can apply delta updates.
 
 ## Building from Source
 
