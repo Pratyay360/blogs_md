@@ -16,6 +16,8 @@ tags:
 ---
 LightCMS is an intuitive, interactive, Git‑based content management system designed to let you write and publish effortlessly without wrestling with complex CMS tools.
 
+![lightcms](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-8d677e.webp)
+
 Compatible with any static site generator (SSG) that supports front matter schemas—Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more, [LightCMS](https://www.lightcms.me/) Makes creating, managing, and publishing content as easy as possible.
 
 Whether you are sharing experiences, documenting your journey, or publishing technical docs, LightCMS turns Markdown ideas into published pages with zero friction.
