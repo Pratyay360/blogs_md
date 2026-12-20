@@ -1,5 +1,5 @@
 ---
-title: Submit Your AppImage to the Portable Linux Apps Catalog
+title: Submit your appImage to the portable linux apps directory
 description: >-
   Learn how to prepare an AppImage recipe, add an AM installation script, and
   submit your app listing and icon to the catalog through GitHub.
