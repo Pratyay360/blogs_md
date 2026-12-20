@@ -14,9 +14,9 @@ tags:
   - hugo
   - astro
 ---
-[LightCMS](https://www.lightcms.me/) Is an easy to use, interactive, Git-based CMS built to help you write and publish without fighting your tooling.
+LightCMS is an intuitive, interactive, Git‑based content management system designed to let you write and publish effortlessly without wrestling with complex CMS tools.
 
-Compatible with any static site generator (SSG) that supports front matter schemas—Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more—[LightCMS](https://www.lightcms.me/) Makes creating, managing, and publishing content effortless.
+Compatible with any static site generator (SSG) that supports front matter schemas—Zola, Hugo, Astro, Jekyll, Eleventy, Next.js, Nuxt, and more, [LightCMS](https://www.lightcms.me/) Makes creating, managing, and publishing content as easy as possible.
 
 Whether you are sharing experiences, documenting your journey, or publishing technical docs, LightCMS turns Markdown ideas into published pages with zero friction.
 
