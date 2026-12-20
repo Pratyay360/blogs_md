@@ -59,6 +59,6 @@ You should now see a folder named `AM scripts` on your desktop.
 └── x86_64-apps
 ```
 
-`appman` generates these files for you. Here is a short video guide walking through the setup:
+`appman` Generates these files for you. Here is a short video guide walking through the setup:
 
 [![YouTube video](https://img.youtube.com/vi/GQBhLXVmhCA/maxresdefault.jpg "YouTube video")](https://www.youtube.com/watch?v=GQBhLXVmhCA)
