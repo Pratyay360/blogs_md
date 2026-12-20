@@ -1,8 +1,8 @@
 ---
-title: LightCMS Git Based CMS for Static Sites
+title: LightCMS git based cms for static sites
 description: >-
-  LightCMS is an open-source Git-based CMS with a live WYSIWYG preview for Zola,
-  Hugo, Astro, Jekyll, and Eleventy. Every edit is a Git commit.
+  LightCMS is an open source, Git based CMS with an excellent content editor
+  that makes you feel like a writer again.
 date: '2026-11-17T10:27:07.328Z'
 updated: '2026-12-02T00:00:00Z'
 slug: lightcms
