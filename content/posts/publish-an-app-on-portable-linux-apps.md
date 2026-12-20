@@ -21,7 +21,7 @@ slug: publish-an-app-on-portable-linux-apps
 
 [![portable linux apps](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/27jmxwrv-ppppppppppppppppppp-png.png "Portable linux apps")](https://github.com/user-attachments/assets/e24abf91-f120-4a9e-b5f5-812c21a34e86)
 
-To submit an app, you need an AppStream metadata file, which you can generate with the [AppStream Metainfo Creator](https://www.freedesktop.org/software/appstream/metainfocreator/#/).
+To submit an app, you need an AppStream metadata file, which you can generate with the [AppStream metainfo Creator](https://www.freedesktop.org/software/appstream/metainfocreator/#/).
 
 Install the `appman` CLI (rootless method):
 
