@@ -76,7 +76,7 @@ Releases also ship with a `.zsync` file so AppImage managers such as [Gear Lever
 
 ## Building from Source
 
-Fork the [vn-appimage repository on GitHub](https://github.com/Pratyay360/vn-appimage) and run its GitHub Actions workflow to build a fresh AppImage.
+Fork the [vn-appimage repository on GitHub](https://github.com/Pratyay360/vn-appimage) And run its GitHub Actions workflow to build a fresh AppImage.
 
 ## Legal &amp; Disclaimer
 
