@@ -20,16 +20,18 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: 16december2024
+image: >-
+  https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-374208.webp
 ---
+
+
 ## Beginning story
 
-During the COVID lockdown, my school was closed and I spent a lot of time watching YouTube on my Windows desktop. One day I came across a video about Linux and riced desktop setups. I liked how minimal and polished they looked, so I decided to try Linux on my own machine.
-
-I was not fully confident yet, so I started with Ubuntu. I downloaded the ISO and tried it in VirtualBox by following tutorials. At the time, most of the software I used was pirated proprietary software like Photoshop and Microsoft Office, so I also needed to find alternatives. I knew being comfortable with the terminal mattered in case I broke something and needed to fix it with a search.
+During the COVID lockdown, my school was closed and I spent a lot of time watching YouTube on my Windows desktop. One day I came across a video about Linux and riced desktop setups. I liked how minimal and polished they looked, so I decided to try Linux on my own machine. I was not fully confident yet, so I started with Ubuntu. I downloaded the ISO and tried it in VirtualBox by following tutorials. At the time, most of the software I used was pirated proprietary software like Photoshop and Microsoft Office, so I also needed to find alternatives. I knew being comfortable with the terminal mattered in case I broke something and needed to fix it with a search.
 
 I installed Ubuntu WSL on my Windows machine and started learning basic Unix commands. I loved spending time in the terminal and VS Code. After using WSL for about a month and a half and running Ubuntu in VirtualBox, I wanted to use Linux more seriously. My desktop did not have much RAM, so the VirtualBox experience was not great.
 
-![Windows Subsystem for Linux - Wikipedia](https://upload.wikimedia.org/wikipedia/commons/2/27/Ubuntu_on_Windows_10_-_bash.png)
+![null](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-bd7c3f.webp)
 
 (This is a visual representation of WSL Obviously copied from internet not mine as I don’t use windows any more)
 
@@ -43,11 +45,15 @@ After spending about one to one‑and‑a‑half months experimenting with Linux
 
 ### Distro Hopping
 
-After installing Linux permanently on my desktop there was no looking back terminal was great, I have found suitable Foss or web based alternatives to whatever I used to do. Installing/ uninstalling apps was easier than ever and after installing Linux I started following multiple Foss advocates and linux channels on YouTube. Ricing desktop changing themes customizing is what I used to do all day. But sadly there isn’t enough option for customization on Gnome.
+After installing Linux permanently on my desktop, there was no looking back terminal was great. I have found suitable Foss or web based
+
+![null](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-374208.webp)
+
+ alternatives to whatever I used to do. Installing and uninstalling apps was easier than ever and after installing Linux I started following multiple Foss advocates and linux channels on YouTube. Ricing the desktop and changing themes customizing is what I used to do all day. But sadly, there isn’t enough options for customization on Gnome.
 
 I began exploring various Linux distributions—Elementary OS, Manjaro, Endeavour OS, Fedora, and others. Some I loved, some didn’t suit my hardware due to driver issues, and a few I may have unintentionally broken. As a beginner, Pop!\\ OS was my favorite; its Ubuntu base and the polished Cosmic desktop made a great first impression.
 
-After hopping between distros, I realized that the window manager and desktop environment, rather than the distribution itself, drive the user experience. After about four to five months with Pop!\\ OS, I switched to Manjaro KDE. It was my first encounter with KDE Plasma, and I was instantly impressed by its limitless customization options. Compared with GNOME, KDE consumes far fewer resources, and I quickly grew to love KRunner an intuitive launcher reminiscent of macOS’s Spotlight.
+After hopping between distros, I realized that the window manager and desktop environment, rather than the distribution itself, drive the user experience. After about four to five months with Pop!\\ OS, I switched to Manjaro KDE. It was my first encounter with KDE Plasma, and I was instantly impressed by its limitless customization options. Compared with GNOME, KDE consumes far fewer resources, and I quickly grew to love KRunner, an intuitive launcher reminiscent of macOS’s Spotlight.
 
 I proudly showed my customized desktop to friends, following tweaks inspired by the “Linux Experiment” YouTube channel. Thanks to Manjaro, I was also introduced to the Arch User Repository (AUR), a collection of build scripts that let anyone install applications natively with minimal effort without relying on sandboxed solutions like Flatpak or Snap.
 
@@ -63,7 +69,7 @@ I spent the lockdown watching numerous movies and web series, and the [show Robo
 
 Many will tell you to buy some crazy gear like wifi adapters for the support of Monitor Mode and packet injection, but I found my 6–7 year-old random generic wifi adapter, which costed about Rs. 250 at the time, works fine. So don’t waste money or procrastinate about not having good wifi gear.
 
-
+![null](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image_6cf48b82-6662-42cc-83d0-1a3fced2ce28.webp)
 
 I set up Kali Linux and Parrot OS on my desktop using VirtualBox and started experimenting with real world scenarios, such as wifi password cracking and exploiting outdated WordPress installations. This hands-on experience has deepened my understanding and somehow inspired me to explore cyber security. 
 
@@ -119,9 +125,9 @@ Atomic/immutable distros like kinoite, bazzite are my new preference. Have start
 
 ### [**Toolbox Containers**](https://containertoolbx.org/)
 
-Toolbox containers are a special type of container in which the user's      `$HOME` Directory is shared between the container and the host. This is particularly advantageous when testing new or untrusted applications in an isolated environment. In fact, even trusted applications that don't necessarily need access to the host's `/usr/bin` can be installed and run inside Toolbox.
+Toolbox containers are a special type of container in which the user's        `$HOME` Directory is shared between the container and the host. This is particularly advantageous when testing new or untrusted applications in an isolated environment. In fact, even trusted applications that don't necessarily need access to the host's `/usr/bin` can be installed and run inside Toolbox.
 
-Toolbox containers also share the host's sockets like, SSH agent and the host's authentication mechanisms. Since the      `$HOME` Directory is shared, user configurations, themes, and other personal customization are seamlessly integrated, providing a consistent experience across the host and container.
+Toolbox containers also share the host's sockets like, SSH agent and the host's authentication mechanisms. Since the        `$HOME` Directory is shared, user configurations, themes, and other personal customization are seamlessly integrated, providing a consistent experience across the host and container.
 
 I've often seen people recommend using Flatpak for GUI applications and Toolbox for command-line tools. However, Toolbox containers are perfectly capable of running GUI applications too. I've been installing and running GUI apps directly inside toolbox containers, I have been using Toolbox for some time now, and, honestly, I have not observed any significant difference in the overall experience. In fact, I even install all of my web browsers inside Toolbox containers.
 
