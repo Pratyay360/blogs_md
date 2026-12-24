@@ -13,6 +13,8 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: caddy-config-generator
+image: >-
+  https://raw.githack.com/Pratyay360/blogs_md/main/static/images/Cpdzr4mz-image-png.png
 ---
 ## [visit](https://caddyconfig.pratyay.online/)
 
