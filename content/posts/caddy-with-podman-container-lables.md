@@ -16,34 +16,36 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: caddy-with-podman-container-lables
+image: >-
+  https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-e015b6.webp
 ---
 ### Why podman?
 
 Podman is an OCI, or Open Container Initiative,‑compatible runtime, which means it can execute any container image identically. What, then, distinguishes runtimes like containerd, Docker, and Podman from one another? 
 
-Podman is generally rootless and used inside the userspace/userland, unlike docker or containerd, and it is daemonless, so no background service runs to manage or monitor containers. Podman runs containers and then vanishes from view, and if you run killall podman, that will not kill the containers because those are treated as independent processes. Podman uses systemd and quadlets as an alternative to docker’s background process architecture.
+Podman is generally rootless and used inside the userspace/userland, unlike docker or containerd, and it is daemon less, so no background service runs to manage or monitor containers. Podman runs containers and then vanishes from view, and if you run, `kill all podman`, that will not kill the containers because those are treated as independent processes. Podman uses systemd and quadlets as an alternative to Docker’s background process architecture.
 
-[caddy-podman on caddy’s official docs.](https://caddyserver.com/docs/modules/podman)
+[caddy-podman on caddy’s official website.](https://caddyserver.com/docs/modules/podman)
 
 [caddy-podman repo](https://github.com/Pratyay360/caddy-podman)
 
+![caddy podman](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-e015b6.webp)
 
-
-In the entire approach our goal would be to use the system as rootless as possible.
+Throughout the whole process, we aim to use the system in the rootless way possible.
 
 
 
 > What is SELinux?
 >
-> Security-Enhanced Linux (SELinux) is a [security](https://www.redhat.com/en/topics/security) architecture for [Linux® systems](https://www.redhat.com/en/topics/linux/what-is-linux) That allows administrators more control over who can access the system. It was originally developed by the United States National Security Agency (NSA) as a series of [patches](https://www.redhat.com/en/topics/linux/what-is-linux-kernel-live-patching) to the [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel) Using Linux Security Modules (LSM).  
+> Security-Enhanced Linux (SELinux) is a [security](https://www.redhat.com/en/topics/security) architecture for [Linux® systems](https://www.redhat.com/en/topics/linux/what-is-linux) that allows administrators more control over who can access the system. It was originally developed by the United States National Security Agency (NSA) as a series of [patches](https://www.redhat.com/en/topics/linux/what-is-linux-kernel-live-patching) for the [Linux kernel](https://www.redhat.com/en/topics/linux/what-is-the-linux-kernel) using Linux Security Modules (LSM).  
 >
 > SELinux was released to the [open source](https://www.redhat.com/en/topics/open-source/what-is-open-source) Community in 2000, and was integrated into the upstream Linux kernel in 2003.
 
-Run the following series of commands to set your system for going ahead with podman and caddy container.
+Run the following series of commands to set up your system for going ahead with podman and caddy container.
 
-To not mess with SELinux, but doing the usual way is not possible as port 80 and 443 comes under the privileged ports *0–1023*.
+To not mess with SELinux, but doing so the usual way is not possible as ports 80 and 443 comes under the privileged ports *0–1023*.
 
-So we will be forwarding traffic from port 80 and 443 to 8080 and 8443 respectively using [firewalld](https://www.redhat.com/en/blog/beginners-guide-firewalld).
+So we will be forwarding traffic from ports 80 and 443 to 8080 and 8443 respectively, using [firewalld](https://www.redhat.com/en/blog/beginners-guide-firewalld).
 
 ```bash
 systemctl --user enable --now podman
@@ -66,13 +68,13 @@ sudo systemctl daemon-reload
 sudo systemctl reboot
 ```
 
-After reboot run the following command to check if podman is running properly
+After a reboot, run the following command to confirm that Podman is functioning properly.
 
 ```bash
 ls -lZ /run/user/1000/podman/podman.sock
 ```
 
-sample Caddyfile for [caddy-podman](https://github.com/Pratyay360/caddy-podman)
+Example `Caddyfile` for the [caddy‑podman project](https://caddyserver.com/docs/modules/podman).
 
 ```caddyfile
 {
@@ -132,11 +134,11 @@ networks:
     external: true
 ```
 
-With custom acme directory like zerossl `https://acme.zerossl.com/v2/DV90`
+Using a custom ACME directory, such as ZeroSSL. `https://acme.zerossl.com/v2/DV90`
 
-By the way this is using a custom caddy image with Cloudflare support as this includes Cloudflare proxy support 
+By the way, this is using a custom caddy image with Cloudflare support as this includes Cloudflare proxy support. 
 
-[quay.io/pratyay360/caddy-podman-cloudflare:latest](quay.io/pratyay360/caddy-podman-cloudflare:latest)
+`quay.io/pratyay360/caddy-podman-cloudflare:latest`
 
 ```yaml
 name: server
@@ -174,7 +176,7 @@ networks:
     external: true
 ```
 
-And connecting container's compose files should be like 
+Connecting the container’s compose files should look like this:
 
 ```yaml
 services:
