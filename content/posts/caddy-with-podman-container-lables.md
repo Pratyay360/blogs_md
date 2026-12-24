@@ -19,9 +19,9 @@ slug: caddy-with-podman-container-lables
 ---
 ### Why podman?
 
-Podman is an oci(open container initiative) compatible runtime, means it can run any container images identically but Then what's the difference between these run times like containerd, docker, podman etc.
+Podman is an OCI, or Open Container Initiative,‑compatible runtime, which means it can execute any container image identically. What, then, distinguishes runtimes like containerd, Docker, and Podman from one another? 
 
-Podman is generally rootless and used inside the [userspace/userland](https://www.redhat.com/en/blog/architecting-containers-part-1-why-understanding-user-space-vs-kernel-space-matters), unlike docker or containerd, it is daemon less so no background service runs to manage and monitor the containers. Podman runs the containers and vanishes from the entire seen, If you run `killall podman` That won’t be killing the containers. Those are treated as independent processes. Podman uses [systemd](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/system_administrators_guide/chap-managing_services_with_systemd) And [quadlets](https://www.redhat.com/en/blog/quadlet-podman) As an alternative to docker’s background process architecture.
+Podman is generally rootless and used inside the userspace/userland, unlike docker or containerd, and it is daemonless, so no background service runs to manage or monitor containers. Podman runs containers and then vanishes from view, and if you run killall podman, that will not kill the containers because those are treated as independent processes. Podman uses systemd and quadlets as an alternative to docker’s background process architecture.
 
 [caddy-podman on caddy’s official docs.](https://caddyserver.com/docs/modules/podman)
 
