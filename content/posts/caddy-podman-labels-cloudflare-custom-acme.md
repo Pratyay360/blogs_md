@@ -16,6 +16,7 @@ tags:
 isCJKLanguage: false
 headless: false
 slug: caddy-podman-labels-cloudflare-custom-acme
+image: 'https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image.webp'
 ---
 I previously covered [caddy-podman](https://github.com/Pratyay360/caddy-podman), the Caddy module I authored (with LLM help). Here’s how to run it in production.
 
