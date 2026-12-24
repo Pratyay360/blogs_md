@@ -49,19 +49,23 @@ I began exploring various Linux distributions—Elementary OS, Manjaro, Endeav
 
 After hopping between distros, I realized that the window manager and desktop environment, rather than the distribution itself, drive the user experience. After about four to five months with Pop!\\ OS, I switched to Manjaro KDE. It was my first encounter with KDE Plasma, and I was instantly impressed by its limitless customization options. Compared with GNOME, KDE consumes far fewer resources, and I quickly grew to love KRunner an intuitive launcher reminiscent of macOS’s Spotlight.
 
-I proudly showed my customized desktop to friends, following tweaks inspired by the “Linux Experiment” YouTube channel. Thanks to Manjaro, I was also introduced to the Arch User Repository (AUR), a collection of build scripts that let anyone install applications natively with minimal effort   without relying on sandboxed solutions like Flatpak or Snap.
+I proudly showed my customized desktop to friends, following tweaks inspired by the “Linux Experiment” YouTube channel. Thanks to Manjaro, I was also introduced to the Arch User Repository (AUR), a collection of build scripts that let anyone install applications natively with minimal effort without relying on sandboxed solutions like Flatpak or Snap.
 
 ### Ditching Manjaro
 
-I initially experienced broken applications and even a compromised OS because Manjaro holds Arch packages for testing, which interfered with AUR installed software. After leaving Manjaro, I tried Garuda Linux’s KDE Plasma edition. While the visual polish and tailored animations were impressive, the distribution proved to resource intensive for my hardware, leading to performance issues. Consequently, I switched to EndeavourOS. The EndeavourOS community on Telegram has been exceptionally helpful and active; they have resolved numerous problems I raised, often multiple times.
+I initially experienced broken applications and even a compromised OS because Manjaro holds Arch packages for testing, which interfered with AUR installed software. Additionally, manjaro is somehow not that transparent with [funds](https://news.ycombinator.com/item?id=23940824). After I stopped using  manjaro, I tried Garuda Linux. While its visually polished and tailored animations were impressive, the distribution proved to be very resource intensive for my hardware, leading to performance issues. Consequently, I switched to EndeavourOS. The EndeavourOS community on Telegram has been exceptionally helpful and active; they have resolved numerous problems I asked about.
 
-Although the Linux community is sometimes perceived as unfriendly, my experience with EndeavourOS has been the opposite. After adopting it, my distro‑hopping days came to an end. I have now been using EndeavourOS continuously for two to three years and have finally found a stable, satisfying environment.
+Although the Arch Linux community is sometimes perceived as unfriendly, my experience with EndeavourOS has been the opposite. After adopting it, my distro hopping days came to an end. I had been using EndeavourOS continuously for two to three years and have finally found a stable, satisfying environment.
 
 ### Exploring CyberSecurity
 
-I spent the lockdown watching numerous movies and web series, and the [show Robot](https://www.imdb.com/title/tt4158110/) Sparked my interest in cybersecurity. After viewing HackerSploit’s YouTube videos, I began exploring the field, but most of the content focused on theory rather than hands‑on practice. To fill that gap, I turned to Udemy and Telegram for more practical tutorials.
+I spent the lockdown watching numerous movies and web series, and the [show Robot](https://www.imdb.com/title/tt4158110/) sparked my interest in cybersecurity. After viewing HackerSploit’s YouTube videos, I began exploring the field, but most of the content focused on theory rather than hands‑on practice. To fill that gap, I turned to Udemy and Telegram for pirated videos :).
 
-I set up Kali Linux and Parrot OS on my desktop using VirtualBox and started experimenting with real world scenarios, such as Wi‑Fi password cracking and exploiting outdated WordPress installations. This hands‑on experience has deepened my understanding and fueled my enthusiasm for a career in cybersecurity. 
+Many will tell you to buy some crazy gear like wifi adapters for the support of Monitor Mode and packet injection, but I found my 6–7 year-old random generic wifi adapter, which costed about Rs. 250 at the time, works fine. So don’t waste money or procrastinate about not having good wifi gear.
+
+
+
+I set up Kali Linux and Parrot OS on my desktop using VirtualBox and started experimenting with real world scenarios, such as wifi password cracking and exploiting outdated WordPress installations. This hands-on experience has deepened my understanding and somehow inspired me to explore cyber security. 
 
 ![Kali Linux | Penetration Testing and Ethical Hacking Linux](https://www.kali.org/images/kali-desktop-gnome.jpg)
 
@@ -115,9 +119,9 @@ Atomic/immutable distros like kinoite, bazzite are my new preference. Have start
 
 ### [**Toolbox Containers**](https://containertoolbx.org/)
 
-Toolbox containers are a special type of container in which the user's     `$HOME` Directory is shared between the container and the host. This is particularly advantageous when testing new or untrusted applications in an isolated environment. In fact, even trusted applications that don't necessarily need access to the host's `/usr/bin` can be installed and run inside Toolbox.
+Toolbox containers are a special type of container in which the user's      `$HOME` Directory is shared between the container and the host. This is particularly advantageous when testing new or untrusted applications in an isolated environment. In fact, even trusted applications that don't necessarily need access to the host's `/usr/bin` can be installed and run inside Toolbox.
 
-Toolbox containers also share the host's sockets like, SSH agent and the host's authentication mechanisms. Since the     `$HOME` Directory is shared, user configurations, themes, and other personal customization are seamlessly integrated, providing a consistent experience across the host and container.
+Toolbox containers also share the host's sockets like, SSH agent and the host's authentication mechanisms. Since the      `$HOME` Directory is shared, user configurations, themes, and other personal customization are seamlessly integrated, providing a consistent experience across the host and container.
 
 I've often seen people recommend using Flatpak for GUI applications and Toolbox for command-line tools. However, Toolbox containers are perfectly capable of running GUI applications too. I've been installing and running GUI apps directly inside toolbox containers, I have been using Toolbox for some time now, and, honestly, I have not observed any significant difference in the overall experience. In fact, I even install all of my web browsers inside Toolbox containers.
 
