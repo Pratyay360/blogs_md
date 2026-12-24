@@ -24,12 +24,14 @@ keywords:
   - alma
   - rhel
   - fedora
+image: >-
+  https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-f52166.webp
 ---
+![linux iso](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-f52166.webp)
+
 ## Prerequisites
 
-You should already have a bootc container build CI pipeline based on the [BlueBuild workshop](https://workshop.blue-build.org/). This post starts after that image build works. 
-
-GitHub Actions has enough compute to build the image. Artifact storage is the weak point, so this workflow uploads the finished ISO to a separate file host.
+Assuming you’ve already set up a bootc container build CI pipeline, if not it can be done on the [BlueBuild workshop](https://workshop.blue-build.org/), this guide picks up where the image build succeeds. GitHub Actions offers ample compute power for building the image, but its artifact storage is a bottleneck. To work around this, the workflow uploads the final ISO to an external file‑hosting service.
 
 ![GITHUB ACTIONS](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-png-9.png)
 
@@ -65,13 +67,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The Sigstore/cosign secret used to sign the image.
 >
-> Example:                     `${{ secrets.COSIGN_PRIVATE_KEY }}`
+> Example:                      `${{ secrets.COSIGN_PRIVATE_KEY }}`
 >
 > ### `cosign_public_key:` **(optional)**
 >
 > The public key, but passed as env.
 >
-> Example:                     `${{ secrets.COSIGN_PUBLIC_KEY }}`
+> Example:                      `${{ secrets.COSIGN_PUBLIC_KEY }}`
 >
 > Default: “
 >
@@ -85,7 +87,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The token used to sign into the container registry.
 >
-> Example:                     `${{ github.token }}`
+> Example:                      `${{ github.token }}`
 >
 > Default: “
 >
@@ -93,13 +95,13 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > The username used to sign into the container registry.
 >
-> Default:                     `${{ github.repository_owner }}`
+> Default:                      `${{ github.repository_owner }}`
 >
 > ### `pr_event_number:` **(required)**
 >
 > The event number used to tag images pushed from pull requests.
 >
-> Example:                     `${{ github.event.number }}`
+> Example:                      `${{ github.event.number }}`
 >
 > ### `maximize_build_space:` **(optional)**
 >
@@ -129,7 +131,7 @@ The [BlueBuild GitHub Action reference](https://blue-build.org/reference/github-
 >
 > Example: `ublue-os`
 >
-> Default:                     `${{ github.repository_owner }}`
+> Default:                      `${{ github.repository_owner }}`
 >
 > ### `chunkah:` **(optional)**
 >
