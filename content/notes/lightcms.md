@@ -13,6 +13,7 @@ tags:
   - zola
   - hugo
   - astro
+image: 'https://raw.githack.com/Pratyay360/blogs_md/main/static/images/lcms11.webp'
 ---
 LightCMS is an intuitive, interactive, Git‑based content management system designed to let you write and publish effortlessly without wrestling with complex CMS tools.
 
