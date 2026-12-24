@@ -12,6 +12,8 @@ tags:
   - qca
   - appimage
   - linux
+image: >-
+  https://raw.githack.com/Pratyay360/blogs_md/main/static/images/ZzXzj142-image-png.png
 ---
 > Easy. The key idea of the AppImage format is one app = one file. Every AppImage contains an app and all the files the app needs to run, with no dependencies beyond what is included in the target base operating system.
 >
@@ -41,6 +43,7 @@ There are no restrictions added: this is an unmodified repackaging of the open-s
 
 ## Where to Get QCADesigner-E
 
+
 | Source              | Link                                                                                                                               |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | AppImageHub         | [https://appimage.github.io/QCADesigner-E/](https://appimage.github.io/QCADesigner-E/)                                             |
@@ -49,6 +52,7 @@ There are no restrictions added: this is an unmodified repackaging of the open-s
 | SourceForge         | [https://sourceforge.net/projects/qcadesigner-e/](https://sourceforge.net/projects/qcadesigner-e/)                                 |
 | Repackage repo      | [https://github.com/Pratyay360/QCADesigner-E](https://github.com/Pratyay360/QCADesigner-E)                                         |
 | Original repo       | [https://github.com/FSillT/QCADesigner-E](https://github.com/FSillT/QCADesigner-E)                                                 |
+
 
 ## Can I Use It for Free?
 
