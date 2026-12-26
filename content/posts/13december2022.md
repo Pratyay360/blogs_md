@@ -19,7 +19,11 @@ keywords:
   - opensource
   - education
   - vpn
+image: >-
+  https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-654763.webp
 ---
+![vpn](https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-654763.webp)
+
 ### Step by Step Guide to Setting Up a Free Self Hosted VPN Using GitHub Education Pack
 
 #### Setting Up a privacy friendly Free VPN
@@ -51,13 +55,13 @@ Type this command to see your public/private rsa key pair. Now copy it and paste
 
 ![add ssh keys](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950349767/FYIlaVpZd.png)
 
-Now go to marketplace and search here for "OPENVPN"
+Now go to the marketplace and search here for "OPENVPN"
 
 ![create droplets](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950531573/cO02aZcP7.png)
 
 ![openvpn access server](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950588606/VQ-g7vKu_.png)
 
-Click here and select a server configuration for you as we are using it as VPN our traffic is going to be a bit high so we are choosing this with a high bandwidth(2 terabytes)
+Click here and select a server configuration for you as we are using it as a VPN. Our traffic is going to be a bit high, so we are choosing this with a high bandwidth(2 terabytes)
 
 ![pricing page](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950729615/NLrmhfMC1.png)
 
@@ -69,16 +73,16 @@ Now we are all done and create your customized VPS by clicking here
 
 ![deploy button](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950960541/O7PYfrkup.png)
 
-Now you have to wait for some minutes to let your VPS provider here digital ocean create a VPS for you after everything done, now log into your VPS with ssh like this
+Now you have to wait for some minutes to let your VPS provider here, DigitalOcean, create a VPS for you. After everything is done, now log into your VPS with ssh like this.
 
 ```bash
 ssh root@<ipv4 address>
 ```
 
-You will automatically get some prompt there create an OpenVPN user from there and
-set up a password for it after everything is done go to your browser and search
+You will automatically get some prompt there, create an OpenVPN user from there and  
+set up a password for it. After everything is done go to your browser and search.
 
-And log in there and configure your VPN according to you now log out from there
+And log in there and configure your VPN according to you now log out from there.  
 and open your IPv4 address from there
 
 ![open vpn login page](https://cdn.hashnode.com/res/hashnode/image/upload/v1670951509209/bNrYeEmTM.png)
