@@ -15,6 +15,8 @@ tags:
   - opensource
   - googlesheet
   - database
+image: >-
+  https://cdn.hashnode.com/res/hashnode/image/upload/v1703789052417/37c78462-af4d-48c7-8f71-2ef445f49002.png
 ---
 ## How to Use Google Sheets as a Database: A Complete Guide
 
@@ -168,7 +170,7 @@ As you can see the in the form is inserted into the spread sheet.
 
 ![recieved response](https://cdn.hashnode.com/res/hashnode/image/upload/v1703789052417/37c78462-af4d-48c7-8f71-2ef445f49002.png "recieved response")
 
-### Cons of using spreadsheet as database
+### Cons of using spreadsheet as a database
 
 - Increased Dependency on google's api
 - Less Scalability
