@@ -20,20 +20,20 @@ keywords:
   - education
   - vpn
 ---
-## Step by Step Guide to Setting Up a Free Self Hosted VPN Using GitHub Education Pack
+### Step by Step Guide to Setting Up a Free Self Hosted VPN Using GitHub Education Pack
 
-### Setting Up a privacy friendly Free VPN
+#### Setting Up a privacy friendly Free VPN
 
-To create privacy focused VPN you need a server with a public IP address. You have two practical options:
+To create a privacy-focused VPN, you need a server with a public IP address. You have two practical options:
 
 1. Use a VPS – A virtual private server comes with a dedicated public IP by default, making configuration straightforward and hassle‑free.
 2. Self‑host on a home server – If you prefer to run OpenVPN on your own hardware, you must forward the necessary ports. However, most ISPs use Carrier‑Grade NAT (CGNAT), which makes obtaining a public IP difficult, and some providers charge extra for a dedicated address.
 
 Choosing a VPS especially one located in another country—simplifies the setup and lets you bypass national censorship, an advantage that self‑hosting on a typical home network cannot provide.
 
-With the GitHub education pack you are getting a trial version of [AWS](http://aws.amazon.com), [azure](http://azure.microsoft.com), and [digital ocean](https://m.do.co/c/fc5d82bc2f25) You must have to have a credit card or an international debit card to verify your payment method. Here I am going to use the [digital ocean](https://m.do.co/c/fc5d82bc2f25) in this tutorial you can use your preferred VPS providers.
-
-To improve privacy and add an extra layer of security on DigitalOcean, configure your VPS to use SSH key authentication instead of password authentication. Passwords are vulnerable to brute‑force attacks, whereas SSH keys provide a more secure, reliable method of access.
+> With the GitHub education pack, you are getting a trial version of [AWS](http://aws.amazon.com), [azure](http://azure.microsoft.com), and [Digital Ocean.](https://m.do.co/c/fc5d82bc2f25) You to have a credit card or an international debit card to verify your payment method. Here I am going to use the [digital ocean. I](https://m.do.co/c/fc5d82bc2f25)n this tutorial you can use your preferred VPS providers.
+>
+> To improve privacy and add an extra layer of security on DigitalOcean, configure your VPS to use SSH key authentication instead of password authentication. Passwords are vulnerable to brute‑force attacks, whereas SSH keys provide a more secure, reliable method of access.
 
 ```bash
 ssh-keygen -t rsa
@@ -51,7 +51,7 @@ Type this command to see your public/private rsa key pair. Now copy it and paste
 
 ![add ssh keys](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950349767/FYIlaVpZd.png)
 
-Now go to market place and search here "OPENVPN"
+Now go to marketplace and search here "OPENVPN"
 
 ![create droplets](https://cdn.hashnode.com/res/hashnode/image/upload/v1670950531573/cO02aZcP7.png)
 
