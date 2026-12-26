@@ -31,7 +31,7 @@ image: >-
 To create a privacy-focused VPN, you need a server with a public IP address. You have two practical options:
 
 1. Use a VPS – A virtual private server comes with a dedicated public IP by default, making configuration straightforward and hassle‑free.
-2. Self‑host on a home server – If you prefer to run OpenVPN on your own hardware, you must forward the necessary ports. However, most ISPs use Carrier‑Grade NAT (CGNAT), which makes obtaining a public IP difficult, and some providers charge extra for a dedicated address.
+2. Self‑host on a home server – If you prefer to run OpenVPN on your own hardware, you must forward the necessary ports. However, most ISPs use Carrier Grade NAT (CGNAT), which makes obtaining a public IP difficult, and some providers charge extra for a dedicated address.
 
 Choosing a VPS especially one located in another country—simplifies the setup and lets you bypass national censorship, an advantage that self‑hosting on a typical home network cannot provide.
 
