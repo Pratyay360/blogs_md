@@ -14,7 +14,7 @@ tags:
   - store
 isCJKLanguage: false
 headless: false
-slug: publish-tauri-app-to-microsoft-store
+slug: publish-tauri-app-to-windows-store
 image: >-
   https://raw.githack.com/Pratyay360/blogs_md/main/static/images/image-12fa5b.webp
 ---
